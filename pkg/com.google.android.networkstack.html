@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is com.google.android.networkstack safe to remove? (Network stack) – Samsung bloatware guide</title>
+<meta name="description" content="Do not remove: core package, removing it can break the phone. Core network connectivity module. Without it: Wi-Fi and mobile data.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/pkg/com.google.android.networkstack.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is com.google.android.networkstack safe to remove? (Network stack) – Samsung bloatware guide">
+<meta property="og:description" content="Do not remove: core package, removing it can break the phone. Core network connectivity module. Without it: Wi-Fi and mobile data.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/pkg/com.google.android.networkstack.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is com.google.android.networkstack safe to remove?", "acceptedAnswer": {"@type": "Answer", "text": "No. Do not remove com.google.android.networkstack. It is a core package and removing it can break the phone. What stops working: Wi-Fi and mobile data."}}, {"@type": "Question", "name": "How do I restore com.google.android.networkstack after removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: adb shell cmd package install-existing --user 0 com.google.android.networkstack. A factory reset also restores it."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Samsung bloatware guide</a>
+<nav><a href="../index.html">All apps</a> <a href="../how-to.html">Set up adb</a> <a href="../index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../index.html">All apps</a> › <a href="../index.html#other">Other</a></p>
+<h1>Network stack (<span class="pid">com.google.android.networkstack</span>)</h1>
+<p><span class="badge b-never">Do not remove</span></p>
+
+<h2>What it is</h2>
+<p>Core network connectivity module.</p>
+<p>Package name: <code>com.google.android.networkstack</code> · Category: Other</p>
+
+<h2>Is it safe to remove?</h2>
+<p><strong>No. Do not remove this package.</strong> It's a core part of the phone, and removing it can break important features (see below) or leave the phone unstable. SafeSlim blocks it: the app will not remove it even if you ask.</p>
+
+<h2>What stops working</h2>
+<p>Wi-Fi and mobile data.</p>
+
+<h2>How to remove it</h2>
+<div class="warn"><p><strong>Don't.</strong> This guide doesn't give removal steps for <code>com.google.android.networkstack</code>.
+SafeSlim refuses to remove it.</p></div>
+
+<h2>How to restore it</h2>
+<p>If it was already removed (for example by another tool or script) and something stopped working, put it back with:</p>
+<pre><code>adb shell cmd package install-existing --user 0 com.google.android.networkstack</code></pre>
+<p>A factory reset also brings back every removed app.</p>
+
+<h2>Related: Other</h2>
+<ul class="related">
+<li><a href="com.google.android.ext.services.html">Android core services</a> <code>com.google.android.ext.services</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.google.android.ext.shared.html">Android shared library</a> <code>com.google.android.ext.shared</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.sec.android.provider.badge.html">App icon badges</a> <code>com.sec.android.provider.badge</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.samsung.android.biometrics.app.setting.html">Biometrics</a> <code>com.samsung.android.biometrics.app.setting</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.android.providers.blockednumber.html">Blocked numbers storage</a> <code>com.android.providers.blockednumber</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.android.bluetooth.html">Bluetooth</a> <code>com.android.bluetooth</code> <span class="badge b-never">Do not remove</span></li>
+</ul>
+
+<p><a href="../index.html">← Back to the full Samsung bloatware list</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="../index.html">All apps</a> · <a href="../how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

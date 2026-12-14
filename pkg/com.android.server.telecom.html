@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is com.android.server.telecom safe to remove? (Telecom) – Samsung bloatware guide</title>
+<meta name="description" content="Do not remove: core package, removing it can break the phone. Routes phone calls between apps and the network. Without it: Calls.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/pkg/com.android.server.telecom.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is com.android.server.telecom safe to remove? (Telecom) – Samsung bloatware guide">
+<meta property="og:description" content="Do not remove: core package, removing it can break the phone. Routes phone calls between apps and the network. Without it: Calls.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/pkg/com.android.server.telecom.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is com.android.server.telecom safe to remove?", "acceptedAnswer": {"@type": "Answer", "text": "No. Do not remove com.android.server.telecom. It is a core package and removing it can break the phone. What stops working: Calls."}}, {"@type": "Question", "name": "How do I restore com.android.server.telecom after removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: adb shell cmd package install-existing --user 0 com.android.server.telecom. A factory reset also restores it."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Samsung bloatware guide</a>
+<nav><a href="../index.html">All apps</a> <a href="../how-to.html">Set up adb</a> <a href="../index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../index.html">All apps</a> › <a href="../index.html#carrier-partner">Carrier &amp; partner</a></p>
+<h1>Telecom (<span class="pid">com.android.server.telecom</span>)</h1>
+<p><span class="badge b-never">Do not remove</span></p>
+
+<h2>What it is</h2>
+<p>Routes phone calls between apps and the network.</p>
+<p>Package name: <code>com.android.server.telecom</code> · Category: Carrier &amp; partner</p>
+
+<h2>Is it safe to remove?</h2>
+<p><strong>No. Do not remove this package.</strong> It's a core part of the phone, and removing it can break important features (see below) or leave the phone unstable. SafeSlim blocks it: the app will not remove it even if you ask.</p>
+
+<h2>What stops working</h2>
+<p>Calls.</p>
+
+<h2>How to remove it</h2>
+<div class="warn"><p><strong>Don't.</strong> This guide doesn't give removal steps for <code>com.android.server.telecom</code>.
+SafeSlim refuses to remove it.</p></div>
+
+<h2>How to restore it</h2>
+<p>If it was already removed (for example by another tool or script) and something stopped working, put it back with:</p>
+<pre><code>adb shell cmd package install-existing --user 0 com.android.server.telecom</code></pre>
+<p>A factory reset also brings back every removed app.</p>
+
+<h2>Related: Carrier &amp; partner</h2>
+<ul class="related">
+<li><a href="com.samsung.android.app.telephonyui.html">Call settings UI</a> <code>com.samsung.android.app.telephonyui</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.sec.epdg.html">ePDG</a> <code>com.sec.epdg</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.sec.imsservice.html">IMS service</a> <code>com.sec.imsservice</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.samsung.android.incallui.html">In-call screen</a> <code>com.samsung.android.incallui</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.android.mms.service.html">MMS service</a> <code>com.android.mms.service</code> <span class="badge b-never">Do not remove</span></li>
+<li><a href="com.samsung.android.dialer.html">Phone app</a> <code>com.samsung.android.dialer</code> <span class="badge b-never">Do not remove</span></li>
+</ul>
+
+<p><a href="../index.html">← Back to the full Samsung bloatware list</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="../index.html">All apps</a> · <a href="../how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is com.samsung.android.mateagent safe to remove? (Galaxy Friends) – Samsung bloatware guide</title>
+<meta name="description" content="Caution: removable, but you lose a feature. Background agent for Samsung&#x27;s Galaxy Friends accessory and promotion features.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/pkg/com.samsung.android.mateagent.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is com.samsung.android.mateagent safe to remove? (Galaxy Friends) – Samsung bloatware guide">
+<meta property="og:description" content="Caution: removable, but you lose a feature. Background agent for Samsung&#x27;s Galaxy Friends accessory and promotion features.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/pkg/com.samsung.android.mateagent.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is com.samsung.android.mateagent safe to remove?", "acceptedAnswer": {"@type": "Answer", "text": "Usually. Galaxy Friends (com.samsung.android.mateagent) is rated Caution: the phone keeps working but you lose a feature."}}, {"@type": "Question", "name": "How do I restore com.samsung.android.mateagent after removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: adb shell cmd package install-existing --user 0 com.samsung.android.mateagent. A factory reset also restores it."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Samsung bloatware guide</a>
+<nav><a href="../index.html">All apps</a> <a href="../how-to.html">Set up adb</a> <a href="../index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../index.html">All apps</a> › <a href="../index.html#samsung-extras">Samsung extras</a></p>
+<h1>Galaxy Friends (<span class="pid">com.samsung.android.mateagent</span>)</h1>
+<p><span class="badge b-caution">Caution</span></p>
+
+<h2>What it is</h2>
+<p>Background agent for Samsung&#x27;s Galaxy Friends accessory and promotion features.</p>
+<p>Package name: <code>com.samsung.android.mateagent</code> · Category: Samsung extras</p>
+
+<h2>Is it safe to remove?</h2>
+<p>Usually, but read the next section first. It's rated <strong>Caution</strong>: the phone keeps working normally, but you lose the feature listed below. Remove it only if you don't use that feature.</p>
+
+<h2>What stops working</h2>
+<p>No lost feature is listed for this app.</p>
+
+<h2>How to remove it</h2>
+<p>With adb set up (<a href="../how-to.html">how to enable USB debugging and adb</a>), run:</p>
+<pre><code>adb shell pm uninstall -k --user 0 com.samsung.android.mateagent</code></pre>
+<p>If it worked, adb prints <code>Success</code>. Restart the phone afterwards.</p>
+<p class="small">Always include <code>--user 0</code>. On phones with a Secure Folder or Dual Messenger,
+commands without it can fail with <em>"Shell does not have permission to access user 151"</em>.</p>
+<p>In SafeSlim it's part of these presets: <strong>Maximum</strong>.</p>
+<p>Prefer not to type commands? <a href="../index.html#one-click">Use SafeSlim</a>: tick the app and press
+<em>Remove selected</em>.</p>
+
+<h2>How to restore it</h2>
+<p>Removed it and want it back? Run:</p>
+<pre><code>adb shell cmd package install-existing --user 0 com.samsung.android.mateagent</code></pre>
+<p>A factory reset also brings back every removed app. In SafeSlim, open the <em>Restore</em> tab, select the app and press <em>Restore</em>.</p>
+
+<h2>Related: Samsung extras</h2>
+<ul class="related">
+<li><a href="com.samsung.android.coldwalletservice.html">Blockchain Keystore</a> <code>com.samsung.android.coldwalletservice</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.mdecservice.html">Call &amp; text on other devices</a> <code>com.samsung.android.mdecservice</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.dck.timesync.html">Digital Key time sync</a> <code>com.samsung.android.dck.timesync</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.forest.html">Digital Wellbeing</a> <code>com.samsung.android.forest</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.dynamiclock.html">Dynamic Lock screen</a> <code>com.samsung.android.dynamiclock</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.app.watchmanager.html">Galaxy Wearable</a> <code>com.samsung.android.app.watchmanager</code> <span class="badge b-caution">Caution</span></li>
+</ul>
+
+<p><a href="../index.html">← Back to the full Samsung bloatware list</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="../index.html">All apps</a> · <a href="../how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

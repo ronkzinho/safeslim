@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is com.samsung.android.bixby.service safe to remove? (Bixby service) – Samsung bloatware guide</title>
+<meta name="description" content="Safe to remove. Background service used by Bixby features.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/pkg/com.samsung.android.bixby.service.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is com.samsung.android.bixby.service safe to remove? (Bixby service) – Samsung bloatware guide">
+<meta property="og:description" content="Safe to remove. Background service used by Bixby features.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/pkg/com.samsung.android.bixby.service.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is com.samsung.android.bixby.service safe to remove?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Bixby service (com.samsung.android.bixby.service) is rated Safe: removing it doesn't affect core phone functions. Background service used by Bixby features. What stops working: Bixby features."}}, {"@type": "Question", "name": "How do I restore com.samsung.android.bixby.service after removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: adb shell cmd package install-existing --user 0 com.samsung.android.bixby.service. A factory reset also restores it."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Samsung bloatware guide</a>
+<nav><a href="../index.html">All apps</a> <a href="../how-to.html">Set up adb</a> <a href="../index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../index.html">All apps</a> › <a href="../index.html#bixby">Bixby</a></p>
+<h1>Bixby service (<span class="pid">com.samsung.android.bixby.service</span>)</h1>
+<p><span class="badge b-safe">Safe</span></p>
+
+<h2>What it is</h2>
+<p>Background service used by Bixby features.</p>
+<p>Package name: <code>com.samsung.android.bixby.service</code> · Category: Bixby</p>
+
+<h2>Is it safe to remove?</h2>
+<p>Yes. This is rated <strong>Safe</strong>: removing it doesn't touch core phone functions. It's an extra most people never use.</p>
+
+<h2>What stops working</h2>
+<p>Bixby features.</p>
+
+<h2>How to remove it</h2>
+<p>With adb set up (<a href="../how-to.html">how to enable USB debugging and adb</a>), run:</p>
+<pre><code>adb shell pm uninstall -k --user 0 com.samsung.android.bixby.service</code></pre>
+<p>If it worked, adb prints <code>Success</code>. Restart the phone afterwards.</p>
+<p class="small">Always include <code>--user 0</code>. On phones with a Secure Folder or Dual Messenger,
+commands without it can fail with <em>"Shell does not have permission to access user 151"</em>.</p>
+<p>In SafeSlim it's part of these presets: <strong>Recommended, Maximum</strong>.</p>
+<p>Prefer not to type commands? <a href="../index.html#one-click">Use SafeSlim</a>: tick the app and press
+<em>Remove selected</em>.</p>
+
+<h2>How to restore it</h2>
+<p>Removed it and want it back? Run:</p>
+<pre><code>adb shell cmd package install-existing --user 0 com.samsung.android.bixby.service</code></pre>
+<p>A factory reset also brings back every removed app. In SafeSlim, open the <em>Restore</em> tab, select the app and press <em>Restore</em>.</p>
+
+<h2>Related: Bixby</h2>
+<ul class="related">
+<li><a href="com.samsung.android.visionintelligence.html">Bixby Vision</a> <code>com.samsung.android.visionintelligence</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.bixby.agent.html">Bixby Voice</a> <code>com.samsung.android.bixby.agent</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.bixby.wakeup.html">Bixby voice wake-up</a> <code>com.samsung.android.bixby.wakeup</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.app.settings.bixby.html">Bixby settings</a> <code>com.samsung.android.app.settings.bixby</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.bixbyvision.framework.html">Bixby Vision framework</a> <code>com.samsung.android.bixbyvision.framework</code> <span class="badge b-caution">Caution</span></li>
+<li><a href="com.samsung.android.app.routines.html">Modes and Routines</a> <code>com.samsung.android.app.routines</code> <span class="badge b-caution">Caution</span></li>
+</ul>
+
+<p><a href="../index.html">← Back to the full Samsung bloatware list</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="../index.html">All apps</a> · <a href="../how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is com.wsomacp safe to remove? (Carrier configuration messages) – Samsung bloatware guide</title>
+<meta name="description" content="Expert only: remove only if you know you don&#x27;t need it. Receives over-the-air configuration messages from your carrier (APN/MMS settings). Without it: Automatic carrier settings pushed by SMS; you may have to set MMS/APN manually.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/pkg/com.wsomacp.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is com.wsomacp safe to remove? (Carrier configuration messages) – Samsung bloatware guide">
+<meta property="og:description" content="Expert only: remove only if you know you don&#x27;t need it. Receives over-the-air configuration messages from your carrier (APN/MMS settings). Without it: Automatic carrier settings pushed by SMS; you may have to set MMS/APN manually.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/pkg/com.wsomacp.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is com.wsomacp safe to remove?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you know you don't need it. Carrier configuration messages (com.wsomacp) is rated Expert. What stops working: Automatic carrier settings pushed by SMS; you may have to set MMS/APN manually."}}, {"@type": "Question", "name": "How do I restore com.wsomacp after removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: adb shell cmd package install-existing --user 0 com.wsomacp. A factory reset also restores it."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Samsung bloatware guide</a>
+<nav><a href="../index.html">All apps</a> <a href="../how-to.html">Set up adb</a> <a href="../index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../index.html">All apps</a> › <a href="../index.html#carrier-partner">Carrier &amp; partner</a></p>
+<h1>Carrier configuration messages (<span class="pid">com.wsomacp</span>)</h1>
+<p><span class="badge b-expert">Expert</span></p>
+
+<h2>What it is</h2>
+<p>Receives over-the-air configuration messages from your carrier (APN/MMS settings).</p>
+<p>Package name: <code>com.wsomacp</code> · Category: Carrier &amp; partner</p>
+
+<h2>Is it safe to remove?</h2>
+<p>Only if you know you don't need it. It's rated <strong>Expert</strong>: it backs something that matters on some phones or setups (see below). If you're unsure, leave it installed.</p>
+
+<h2>What stops working</h2>
+<p>Automatic carrier settings pushed by SMS; you may have to set MMS/APN manually.</p>
+
+<h2>How to remove it</h2>
+<p>With adb set up (<a href="../how-to.html">how to enable USB debugging and adb</a>), run:</p>
+<pre><code>adb shell pm uninstall -k --user 0 com.wsomacp</code></pre>
+<p>If it worked, adb prints <code>Success</code>. Restart the phone afterwards.</p>
+<p class="small">Always include <code>--user 0</code>. On phones with a Secure Folder or Dual Messenger,
+commands without it can fail with <em>"Shell does not have permission to access user 151"</em>.</p>
+<p>SafeSlim doesn't include it in any preset; you have to tick it yourself.</p>
+<p>Prefer not to type commands? <a href="../index.html#one-click">Use SafeSlim</a>: tick the app and press
+<em>Remove selected</em>.</p>
+
+<h2>How to restore it</h2>
+<p>Removed it and want it back? Run:</p>
+<pre><code>adb shell cmd package install-existing --user 0 com.wsomacp</code></pre>
+<p>A factory reset also brings back every removed app. In SafeSlim, open the <em>Restore</em> tab, select the app and press <em>Restore</em>.</p>
+
+<h2>Related: Carrier &amp; partner</h2>
+<ul class="related">
+<li><a href="com.samsung.android.app.telephonyui.esimclient.html">eSIM manager</a> <code>com.samsung.android.app.telephonyui.esimclient</code> <span class="badge b-expert">Expert</span></li>
+<li><a href="com.android.stk.html">SIM Toolkit</a> <code>com.android.stk</code> <span class="badge b-expert">Expert</span></li>
+<li><a href="com.android.stk2.html">SIM Toolkit (SIM 2)</a> <code>com.android.stk2</code> <span class="badge b-expert">Expert</span></li>
+<li><a href="com.booking.html">Booking.com</a> <code>com.booking</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.sec.android.app.chromecustomizations.html">Chrome partner customizations</a> <code>com.sec.android.app.chromecustomizations</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.ebay.carrier.html">eBay installer</a> <code>com.ebay.carrier</code> <span class="badge b-safe">Safe</span></li>
+</ul>
+
+<p><a href="../index.html">← Back to the full Samsung bloatware list</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="../index.html">All apps</a> · <a href="../how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

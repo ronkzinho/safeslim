@@ -1,0 +1,67 @@
+:root{
+--bg:#ffffff;--fg:#1b1f24;--muted:#5b6470;--line:#e3e6ea;--card:#f6f7f9;--link:#0b5cd5;
+--code-bg:#f1f3f5;--accent:#0b5cd5;--accent-fg:#fff;
+--safe:#1a7f37;--safe-bg:#e6f4ea;--caution:#8a5a00;--caution-bg:#fff4d6;
+--expert:#a4400b;--expert-bg:#fde8dc;--never:#b42318;--never-bg:#fde7e7}
+@media (prefers-color-scheme:dark){:root{
+--bg:#121417;--fg:#e6e8eb;--muted:#9aa3ad;--line:#2a2f36;--card:#1a1e23;--link:#79b0ff;
+--code-bg:#1f242a;--accent:#3b82f6;--accent-fg:#fff;
+--safe:#6fdc8c;--safe-bg:#12301c;--caution:#f5c451;--caution-bg:#3a2d0b;
+--expert:#ffa070;--expert-bg:#3d2012;--never:#ff8a80;--never-bg:#3e1616}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+a{color:var(--link)}
+h1{font-size:1.9rem;line-height:1.25;margin:1.2rem 0 .6rem}
+h2{font-size:1.35rem;margin:2rem 0 .6rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .5rem}
+code,pre{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;font-size:.9em}
+code{background:var(--code-bg);padding:.1em .35em;border-radius:4px;word-break:break-all}
+pre{background:var(--code-bg);padding:12px 14px;border-radius:8px;overflow-x:auto;border:1px solid var(--line)}
+pre code{background:none;padding:0;word-break:normal}
+.top{border-bottom:1px solid var(--line);background:var(--card)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
+.brand{font-weight:700;text-decoration:none;color:var(--fg)}
+.top nav a{margin-left:14px;text-decoration:none}
+.top nav a:first-child{margin-left:0}
+.lead{font-size:1.08rem;color:var(--muted)}
+.small{font-size:.88rem;color:var(--muted)}
+.crumbs{font-size:.9rem;color:var(--muted);margin-top:1rem}
+.pid{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.8em;word-break:break-all}
+.badge{display:inline-block;padding:.1em .55em;border-radius:999px;font-size:.8rem;font-weight:600;white-space:nowrap}
+.b-safe{color:var(--safe);background:var(--safe-bg)}
+.b-caution{color:var(--caution);background:var(--caution-bg)}
+.b-expert{color:var(--expert);background:var(--expert-bg)}
+.b-never{color:var(--never);background:var(--never-bg)}
+dl.risks{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px}
+dl.risks dd{margin:0}
+.toc{line-height:2}
+.search{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;border-bottom:1px solid var(--line)}
+.search label{display:block;font-weight:600;margin-bottom:4px}
+.search input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+.search p{margin:4px 0 0;min-height:1.2em}
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--muted)}
+.count{color:var(--muted);font-weight:400;font-size:.9rem}
+.warn{border:1px solid var(--never);background:var(--never-bg);border-radius:8px;padding:2px 16px}
+.related{padding-left:1.1rem}
+.related li{margin:4px 0}
+.cta{margin-top:2.5rem;padding:4px 20px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:2px 16px}
+.price{font-size:.95rem;color:var(--muted);font-weight:400}
+.btn{display:inline-block;padding:9px 16px;border-radius:8px;background:var(--accent);color:var(--accent-fg);text-decoration:none;font-weight:600}
+.btn-pro{background:var(--safe);color:var(--bg)}
+.foot{margin-top:3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;padding:10px 0 24px}
+[hidden]{display:none!important}
+@media (max-width:640px){
+h1{font-size:1.5rem}
+dl.risks{grid-template-columns:1fr}
+dl.risks dd{margin-bottom:8px}
+table thead{display:none}
+table tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}
+table td{display:block;border:0;padding:2px 0}
+}

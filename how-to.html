@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to enable USB debugging and use adb on a Samsung Galaxy</title>
+<meta name="description" content="Turn on Developer options, USB debugging or wireless debugging on a Samsung Galaxy (One UI 5–7) and learn the adb commands to remove and restore preinstalled apps.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/how-to.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How to enable USB debugging and use adb on a Samsung Galaxy">
+<meta property="og:description" content="Turn on Developer options, USB debugging or wireless debugging on a Samsung Galaxy (One UI 5–7) and learn the adb commands to remove and restore preinstalled apps.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/how-to.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Samsung bloatware guide</a>
+<nav><a href="index.html">All apps</a> <a href="how-to.html">Set up adb</a> <a href="index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<h1>How to set up adb on a Samsung Galaxy phone</h1>
+<p class="lead">To remove preinstalled apps without root you need adb, Android's debugging bridge.
+This page covers turning on USB debugging or wireless debugging and the few adb commands you need.
+Steps written for One UI 5–7 (checked on a Galaxy S20 FE (One UI 5.1)); menu names can differ slightly between versions.</p>
+
+<h2>1. Turn on Developer options</h2>
+<ol>
+<li>Open <strong>Settings › About phone › Software information</strong>.</li>
+<li>Tap <strong>Build number</strong> 7 times. Enter your PIN if asked. You'll see "Developer mode has been turned on".</li>
+<li>Go back to <strong>Settings</strong>. <strong>Developer options</strong> now appears at the bottom.</li>
+</ol>
+
+<h2>2a. USB debugging (with a cable)</h2>
+<ol>
+<li>In <strong>Developer options</strong>, turn on <strong>USB debugging</strong>.</li>
+<li>Plug the phone into the PC with a data cable.</li>
+<li>On the phone, a prompt asks to <strong>Allow USB debugging</strong> for this computer. Tap <strong>Allow</strong>.</li>
+</ol>
+
+<h2>2b. Wireless debugging (no cable, Android 11+)</h2>
+<ol>
+<li>Connect the phone and the PC to the same Wi-Fi network.</li>
+<li>In <strong>Developer options</strong>, turn on <strong>Wireless debugging</strong>, then tap its name to open it.</li>
+<li>Tap <strong>Pair device with pairing code</strong>. The phone shows an IP address, a port and a 6-digit code.</li>
+<li>On the PC: <code>adb pair &lt;ip&gt;:&lt;pairing-port&gt;</code> and type the code.</li>
+<li>Then connect using the address shown on the main Wireless debugging screen (it uses a different port):
+<code>adb connect &lt;ip&gt;:&lt;port&gt;</code>.</li>
+</ol>
+<p>SafeSlim does this for you with <em>Connect over Wi-Fi…</em>.</p>
+
+<h2>3. Get adb on Windows</h2>
+<p>adb comes in Google's <strong>Android SDK Platform-Tools</strong> package. Download it from Google's
+Android developer site, unzip it, and open a terminal in that folder. (SafeSlim downloads the same official
+package automatically if adb isn't on your PC.)</p>
+
+<h2>4. adb basics</h2>
+<table class="cmds">
+<thead><tr><th>Command</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>adb devices</code></td><td>Lists connected phones. You want to see your device with the state <code>device</code> (not <code>unauthorized</code>).</td></tr>
+<tr><td><code>adb shell pm list packages --user 0</code></td><td>Lists installed packages for your user.</td></tr>
+<tr><td><code>adb shell pm uninstall -k --user 0 &lt;package&gt;</code></td><td>Removes an app for your user. The app stays on the system partition.</td></tr>
+<tr><td><code>adb shell cmd package install-existing --user 0 &lt;package&gt;</code></td><td>Brings a removed app back.</td></tr>
+<tr><td><code>adb shell pm list packages -u --user 0</code></td><td>Includes uninstalled-for-user packages too (handy to find what you removed).</td></tr>
+</tbody></table>
+
+<h2>Why always <code>--user 0</code>?</h2>
+<p>User 0 is the phone's main user. A Secure Folder or Dual Messenger creates extra users (such as 150 or 151).
+Commands that don't name a user can then fail with <em>"Shell does not have permission to access user 151"</em>.
+Adding <code>--user 0</code> avoids that.</p>
+
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong><code>unauthorized</code> in adb devices</strong>: unlock the phone and accept the "Allow USB debugging" prompt. If it doesn't show, unplug and plug in again, or use <em>Revoke USB debugging authorisations</em> in Developer options and retry.</li>
+<li><strong>Phone not listed at all</strong>: try another cable or USB port; some cables only charge.</li>
+<li><strong>An app came back</strong>: big One UI updates can reinstall some apps. Remove it again.</li>
+</ul>
+
+<p>Next: <a href="index.html#list">pick what to remove from the list</a>.</p>
+
+<section id="one-click" class="cta">
+<h2>Do it in one click</h2>
+<p>Typing adb commands one package at a time works, but it's slow and easy to get wrong.
+<strong>SafeSlim</strong> is a small Windows app that does the same per-user uninstall for you,
+using the list on this page. Every row shows its risk and what you lose, apps marked
+<em>Do not remove</em> are blocked, and anything it removes can be restored.</p>
+<div class="cards">
+<div class="card">
+<h3>SafeSlim Free</h3>
+<ul>
+<li>Scan the phone and tick apps one by one</li>
+<li><strong>Light</strong> quick pick (obvious third-party preloads)</li>
+<li>Risk rating and "what you lose" on every row</li>
+<li>Core packages are blocked</li>
+<li>Restore any removed app</li>
+<li>Works with Secure Folder / Dual Messenger (<code>--user 0</code>)</li>
+</ul>
+<p><a class="btn" href="https://github.com/ronkzinho/safeslim/releases/latest">Download SafeSlim Free</a></p>
+</div>
+<div class="card">
+<h3>SafeSlim Pro <span class="price">$5, one-time</span></h3>
+<ul>
+<li>Everything in Free</li>
+<li>Quick picks: <strong>Recommended</strong> and <strong>Maximum</strong></li>
+<li><strong>Undo everything</strong>: put back every app SafeSlim removed, in one go</li>
+</ul>
+<p><a class="btn btn-pro" href="https://ko-fi.com/s/51c492d602">Get SafeSlim Pro</a></p>
+</div>
+</div>
+<p class="small">Windows only. Made for Samsung Galaxy phones on One UI 5–7, tested on a Galaxy S20 FE (One UI 5.1).
+On first run it downloads Google's official platform-tools (adb) if they aren't already on your PC.
+Removed apps don't free storage space; the gain is fewer background services, notifications and ads.</p>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="index.html">All apps</a> · <a href="how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

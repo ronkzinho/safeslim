@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is com.samsung.android.game.gos safe to remove? (Game Optimizing Service) – Samsung bloatware guide</title>
+<meta name="description" content="Caution: removable, but you lose a feature. Adjusts CPU/GPU limits and heat while gaming. Without it: Game performance profiles; games may run hotter or with different performance.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/pkg/com.samsung.android.game.gos.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Is com.samsung.android.game.gos safe to remove? (Game Optimizing Service) – Samsung bloatware guide">
+<meta property="og:description" content="Caution: removable, but you lose a feature. Adjusts CPU/GPU limits and heat while gaming. Without it: Game performance profiles; games may run hotter or with different performance.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/pkg/com.samsung.android.game.gos.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is com.samsung.android.game.gos safe to remove?", "acceptedAnswer": {"@type": "Answer", "text": "Usually. Game Optimizing Service (com.samsung.android.game.gos) is rated Caution: the phone keeps working but you lose a feature. What stops working: Game performance profiles; games may run hotter or with different performance."}}, {"@type": "Question", "name": "How do I restore com.samsung.android.game.gos after removing it?", "acceptedAnswer": {"@type": "Answer", "text": "Run: adb shell cmd package install-existing --user 0 com.samsung.android.game.gos. A factory reset also restores it."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Samsung bloatware guide</a>
+<nav><a href="../index.html">All apps</a> <a href="../how-to.html">Set up adb</a> <a href="../index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumbs"><a href="../index.html">All apps</a> › <a href="../index.html#games-ar">Games &amp; AR</a></p>
+<h1>Game Optimizing Service (<span class="pid">com.samsung.android.game.gos</span>)</h1>
+<p><span class="badge b-caution">Caution</span></p>
+
+<h2>What it is</h2>
+<p>Adjusts CPU/GPU limits and heat while gaming.</p>
+<p>Package name: <code>com.samsung.android.game.gos</code> · Category: Games &amp; AR</p>
+
+<h2>Is it safe to remove?</h2>
+<p>Usually, but read the next section first. It's rated <strong>Caution</strong>: the phone keeps working normally, but you lose the feature listed below. Remove it only if you don't use that feature.</p>
+
+<h2>What stops working</h2>
+<p>Game performance profiles; games may run hotter or with different performance.</p>
+
+<h2>How to remove it</h2>
+<p>With adb set up (<a href="../how-to.html">how to enable USB debugging and adb</a>), run:</p>
+<pre><code>adb shell pm uninstall -k --user 0 com.samsung.android.game.gos</code></pre>
+<p>If it worked, adb prints <code>Success</code>. Restart the phone afterwards.</p>
+<p class="small">Always include <code>--user 0</code>. On phones with a Secure Folder or Dual Messenger,
+commands without it can fail with <em>"Shell does not have permission to access user 151"</em>.</p>
+<p>In SafeSlim it's part of these presets: <strong>Maximum</strong>.</p>
+<p>Prefer not to type commands? <a href="../index.html#one-click">Use SafeSlim</a>: tick the app and press
+<em>Remove selected</em>.</p>
+
+<h2>How to restore it</h2>
+<p>Removed it and want it back? Run:</p>
+<pre><code>adb shell cmd package install-existing --user 0 com.samsung.android.game.gos</code></pre>
+<p>A factory reset also brings back every removed app. In SafeSlim, open the <em>Restore</em> tab, select the app and press <em>Restore</em>.</p>
+
+<h2>Related: Games &amp; AR</h2>
+<ul class="related">
+<li><a href="com.samsung.android.ardrawing.html">AR Doodle</a> <code>com.samsung.android.ardrawing</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.sec.android.autodoodle.service.html">AR Doodle service</a> <code>com.sec.android.autodoodle.service</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.aremoji.html">AR Emoji</a> <code>com.samsung.android.aremoji</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.aremojieditor.html">AR Emoji Editor</a> <code>com.samsung.android.aremojieditor</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.app.camera.sticker.facearavatar.preload.html">AR Emoji stickers</a> <code>com.samsung.android.app.camera.sticker.facearavatar.preload</code> <span class="badge b-safe">Safe</span></li>
+<li><a href="com.samsung.android.arzone.html">AR Zone</a> <code>com.samsung.android.arzone</code> <span class="badge b-safe">Safe</span></li>
+</ul>
+
+<p><a href="../index.html">← Back to the full Samsung bloatware list</a></p>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="../index.html">All apps</a> · <a href="../how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>

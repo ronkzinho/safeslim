@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samsung bloatware: what&#x27;s safe to remove (One UI 5–7)</title>
+<meta name="description" content="Which Samsung Galaxy preinstalled apps are safe to remove on One UI 5–7? 239 packages rated Safe, Caution, Expert or Do not remove, with what you lose. Reversible, no root.">
+<link rel="canonical" href="https://ronkzinho.github.io/safeslim/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Samsung bloatware: what&#x27;s safe to remove (One UI 5–7)">
+<meta property="og:description" content="Which Samsung Galaxy preinstalled apps are safe to remove on One UI 5–7? 239 packages rated Safe, Caution, Expert or Do not remove, with what you lose. Reversible, no root.">
+<meta property="og:url" content="https://ronkzinho.github.io/safeslim/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html">Samsung bloatware guide</a>
+<nav><a href="index.html">All apps</a> <a href="how-to.html">Set up adb</a> <a href="index.html#one-click">SafeSlim</a></nav>
+</div></header>
+<main class="wrap">
+<h1>Samsung bloatware: what's safe to remove (One UI 5–7)</h1>
+<p class="lead">A plain-English list of 239 preinstalled Samsung, Google, carrier and partner
+packages, each rated by how safe it is to remove and what you lose without it.</p>
+
+<h2>How removal works (no root needed)</h2>
+<p>Galaxy phones won't let you uninstall most preloaded apps from Settings. With <strong>adb</strong>
+(Android's USB debugging tool) you can run a <em>per-user uninstall</em>:
+<code>pm uninstall -k --user 0 &lt;package&gt;</code>. This hides the app from your user account. The app
+itself stays on the read-only system partition, so nothing is deleted.</p>
+<ul>
+<li><strong>It's reversible.</strong> <code>cmd package install-existing --user 0 &lt;package&gt;</code> brings an app
+back, and so does a factory reset.</li>
+<li><strong>No root.</strong> You only need USB debugging (or wireless debugging) turned on. See
+<a href="how-to.html">how to set up adb on a Galaxy phone</a>.</li>
+<li><strong>It doesn't free storage.</strong> The gain is fewer background services, notifications and ads, and a
+cleaner app drawer.</li>
+<li><strong>Big One UI updates</strong> can bring some apps back.</li>
+</ul>
+
+<h2>Risk levels</h2>
+<dl class="risks">
+<dt><span class="badge b-safe">Safe</span></dt><dd>Extras you can remove without affecting core functions (78 apps).</dd>
+<dt><span class="badge b-caution">Caution</span></dt><dd>The phone works fine, but you lose a specific feature. Check "What you lose" (46 apps).</dd>
+<dt><span class="badge b-expert">Expert</span></dt><dd>Matters on some phones or setups. Only remove if you know you don't need it (31 apps).</dd>
+<dt><span class="badge b-never">Do not remove</span></dt><dd>Core parts of the phone. Removing them can break it (84 apps).</dd>
+</dl>
+
+<h2 id="list">The list</h2>
+<p class="toc"><a href="#facebook-meta">Facebook/Meta</a> · <a href="#microsoft">Microsoft</a> · <a href="#carrier-partner">Carrier &amp; partner</a> · <a href="#bixby">Bixby</a> · <a href="#samsung-extras">Samsung extras</a> · <a href="#samsung-services">Samsung services</a> · <a href="#google-extras">Google extras</a> · <a href="#games-ar">Games &amp; AR</a> · <a href="#health-fitness">Health &amp; fitness</a> · <a href="#other">Other</a></p>
+<div class="search">
+<label for="q">Search by app name or package</label>
+<input id="q" type="search" placeholder="e.g. bixby, com.facebook, AR Zone" autocomplete="off">
+<p id="qcount" class="small" aria-live="polite"></p>
+</div>
+<section class="group" id="facebook-meta">
+<h3>Facebook/Meta <span class="count">(4)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="facebook com.facebook.katana"><td><a href="pkg/com.facebook.katana.html">Facebook</a></td><td><code>com.facebook.katana</code></td><td><span class="badge b-safe">Safe</span></td><td>The Facebook app (reinstall from Play Store if wanted).</td></tr>
+<tr data-s="facebook app installer com.facebook.system"><td><a href="pkg/com.facebook.system.html">Facebook App Installer</a></td><td><code>com.facebook.system</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+<tr data-s="facebook app manager com.facebook.appmanager"><td><a href="pkg/com.facebook.appmanager.html">Facebook App Manager</a></td><td><code>com.facebook.appmanager</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+<tr data-s="facebook services com.facebook.services"><td><a href="pkg/com.facebook.services.html">Facebook Services</a></td><td><code>com.facebook.services</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="microsoft">
+<h3>Microsoft <span class="count">(4)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="microsoft office (preload) com.microsoft.office.officehubrow"><td><a href="pkg/com.microsoft.office.officehubrow.html">Microsoft Office (preload)</a></td><td><code>com.microsoft.office.officehubrow</code></td><td><span class="badge b-safe">Safe</span></td><td>The Office app (reinstall from Play Store if wanted).</td></tr>
+<tr data-s="link to windows com.microsoft.appmanager"><td><a href="pkg/com.microsoft.appmanager.html">Link to Windows</a></td><td><code>com.microsoft.appmanager</code></td><td><span class="badge b-caution">Caution</span></td><td>Phone Link / Link to Windows (notifications, calls and photos on your PC).</td></tr>
+<tr data-s="microsoft onedrive com.microsoft.skydrive"><td><a href="pkg/com.microsoft.skydrive.html">Microsoft OneDrive</a></td><td><code>com.microsoft.skydrive</code></td><td><span class="badge b-caution">Caution</span></td><td>OneDrive app and Gallery&#x27;s OneDrive sync option.</td></tr>
+<tr data-s="microsoft swiftkey (preload) com.touchtype.swiftkey"><td><a href="pkg/com.touchtype.swiftkey.html">Microsoft SwiftKey (preload)</a></td><td><code>com.touchtype.swiftkey</code></td><td><span class="badge b-expert">Expert</span></td><td>Typing if it is your only or current keyboard.</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="carrier-partner">
+<h3>Carrier &amp; partner <span class="count">(25)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="booking.com com.booking"><td><a href="pkg/com.booking.html">Booking.com</a></td><td><code>com.booking</code></td><td><span class="badge b-safe">Safe</span></td><td>The Booking.com app (reinstall from Play Store if wanted).</td></tr>
+<tr data-s="chrome partner customizations com.sec.android.app.chromecustomizations"><td><a href="pkg/com.sec.android.app.chromecustomizations.html">Chrome partner customizations</a></td><td><code>com.sec.android.app.chromecustomizations</code></td><td><span class="badge b-safe">Safe</span></td><td>Partner bookmarks in Chrome.</td></tr>
+<tr data-s="ebay installer com.ebay.carrier"><td><a href="pkg/com.ebay.carrier.html">eBay installer</a></td><td><code>com.ebay.carrier</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+<tr data-s="linkedin com.linkedin.android"><td><a href="pkg/com.linkedin.android.html">LinkedIn</a></td><td><code>com.linkedin.android</code></td><td><span class="badge b-safe">Safe</span></td><td>The LinkedIn app (reinstall from Play Store if wanted).</td></tr>
+<tr data-s="netflix com.netflix.mediaclient"><td><a href="pkg/com.netflix.mediaclient.html">Netflix</a></td><td><code>com.netflix.mediaclient</code></td><td><span class="badge b-safe">Safe</span></td><td>The Netflix app (reinstall from Play Store if wanted).</td></tr>
+<tr data-s="netflix activation com.netflix.partner.activation"><td><a href="pkg/com.netflix.partner.activation.html">Netflix activation</a></td><td><code>com.netflix.partner.activation</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+<tr data-s="partner bookmarks com.android.providers.partnerbookmarks"><td><a href="pkg/com.android.providers.partnerbookmarks.html">Partner bookmarks</a></td><td><code>com.android.providers.partnerbookmarks</code></td><td><span class="badge b-safe">Safe</span></td><td>Preset partner bookmarks.</td></tr>
+<tr data-s="spotify com.spotify.music"><td><a href="pkg/com.spotify.music.html">Spotify</a></td><td><code>com.spotify.music</code></td><td><span class="badge b-safe">Safe</span></td><td>The Spotify app (reinstall from Play Store if wanted).</td></tr>
+<tr data-s="swiftkey factory settings com.swiftkey.swiftkeyconfigurator"><td><a href="pkg/com.swiftkey.swiftkeyconfigurator.html">SwiftKey factory settings</a></td><td><code>com.swiftkey.swiftkeyconfigurator</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+<tr data-s="upday news de.axelspringer.yana.zeropage"><td><a href="pkg/de.axelspringer.yana.zeropage.html">upday news</a></td><td><code>de.axelspringer.yana.zeropage</code></td><td><span class="badge b-safe">Safe</span></td><td>upday news feed.</td></tr>
+<tr data-s="hiya caller id service com.hiya.star"><td><a href="pkg/com.hiya.star.html">Hiya caller ID service</a></td><td><code>com.hiya.star</code></td><td><span class="badge b-caution">Caution</span></td><td>Caller ID and spam labels from Smart Call.</td></tr>
+<tr data-s="carrier configuration messages com.wsomacp"><td><a href="pkg/com.wsomacp.html">Carrier configuration messages</a></td><td><code>com.wsomacp</code></td><td><span class="badge b-expert">Expert</span></td><td>Automatic carrier settings pushed by SMS; you may have to set MMS/APN manually.</td></tr>
+<tr data-s="esim manager com.samsung.android.app.telephonyui.esimclient"><td><a href="pkg/com.samsung.android.app.telephonyui.esimclient.html">eSIM manager</a></td><td><code>com.samsung.android.app.telephonyui.esimclient</code></td><td><span class="badge b-expert">Expert</span></td><td>Adding or managing eSIMs.</td></tr>
+<tr data-s="sim toolkit com.android.stk"><td><a href="pkg/com.android.stk.html">SIM Toolkit</a></td><td><code>com.android.stk</code></td><td><span class="badge b-expert">Expert</span></td><td>Carrier SIM services (some mobile payments and SIM menus).</td></tr>
+<tr data-s="sim toolkit (sim 2) com.android.stk2"><td><a href="pkg/com.android.stk2.html">SIM Toolkit (SIM 2)</a></td><td><code>com.android.stk2</code></td><td><span class="badge b-expert">Expert</span></td><td>Carrier SIM services on SIM 2.</td></tr>
+<tr data-s="call settings ui com.samsung.android.app.telephonyui"><td><a href="pkg/com.samsung.android.app.telephonyui.html">Call settings UI</a></td><td><code>com.samsung.android.app.telephonyui</code></td><td><span class="badge b-never">Do not remove</span></td><td>Call and SIM settings.</td></tr>
+<tr data-s="epdg com.sec.epdg"><td><a href="pkg/com.sec.epdg.html">ePDG</a></td><td><code>com.sec.epdg</code></td><td><span class="badge b-never">Do not remove</span></td><td>Wi-Fi calling.</td></tr>
+<tr data-s="ims service com.sec.imsservice"><td><a href="pkg/com.sec.imsservice.html">IMS service</a></td><td><code>com.sec.imsservice</code></td><td><span class="badge b-never">Do not remove</span></td><td>VoLTE calls (no calls on 4G/5G-only networks).</td></tr>
+<tr data-s="in-call screen com.samsung.android.incallui"><td><a href="pkg/com.samsung.android.incallui.html">In-call screen</a></td><td><code>com.samsung.android.incallui</code></td><td><span class="badge b-never">Do not remove</span></td><td>Answering and managing calls.</td></tr>
+<tr data-s="mms service com.android.mms.service"><td><a href="pkg/com.android.mms.service.html">MMS service</a></td><td><code>com.android.mms.service</code></td><td><span class="badge b-never">Do not remove</span></td><td>MMS messages.</td></tr>
+<tr data-s="phone app com.samsung.android.dialer"><td><a href="pkg/com.samsung.android.dialer.html">Phone app</a></td><td><code>com.samsung.android.dialer</code></td><td><span class="badge b-never">Do not remove</span></td><td>Making calls.</td></tr>
+<tr data-s="phone services com.android.phone"><td><a href="pkg/com.android.phone.html">Phone services</a></td><td><code>com.android.phone</code></td><td><span class="badge b-never">Do not remove</span></td><td>Calls, SMS and mobile data.</td></tr>
+<tr data-s="samsung phone service com.sec.phone"><td><a href="pkg/com.sec.phone.html">Samsung phone service</a></td><td><code>com.sec.phone</code></td><td><span class="badge b-never">Do not remove</span></td><td>Mobile network.</td></tr>
+<tr data-s="telecom com.android.server.telecom"><td><a href="pkg/com.android.server.telecom.html">Telecom</a></td><td><code>com.android.server.telecom</code></td><td><span class="badge b-never">Do not remove</span></td><td>Calls.</td></tr>
+<tr data-s="telephony storage com.android.providers.telephony"><td><a href="pkg/com.android.providers.telephony.html">Telephony storage</a></td><td><code>com.android.providers.telephony</code></td><td><span class="badge b-never">Do not remove</span></td><td>SMS, MMS and mobile data.</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="bixby">
+<h3>Bixby <span class="count">(8)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="bixby service com.samsung.android.bixby.service"><td><a href="pkg/com.samsung.android.bixby.service.html">Bixby service</a></td><td><code>com.samsung.android.bixby.service</code></td><td><span class="badge b-safe">Safe</span></td><td>Bixby features.</td></tr>
+<tr data-s="bixby vision com.samsung.android.visionintelligence"><td><a href="pkg/com.samsung.android.visionintelligence.html">Bixby Vision</a></td><td><code>com.samsung.android.visionintelligence</code></td><td><span class="badge b-safe">Safe</span></td><td>Bixby Vision mode in Camera and Gallery.</td></tr>
+<tr data-s="bixby voice com.samsung.android.bixby.agent"><td><a href="pkg/com.samsung.android.bixby.agent.html">Bixby Voice</a></td><td><code>com.samsung.android.bixby.agent</code></td><td><span class="badge b-safe">Safe</span></td><td>Bixby voice commands; the side key can still be set to power off or another app.</td></tr>
+<tr data-s="bixby voice wake-up com.samsung.android.bixby.wakeup"><td><a href="pkg/com.samsung.android.bixby.wakeup.html">Bixby voice wake-up</a></td><td><code>com.samsung.android.bixby.wakeup</code></td><td><span class="badge b-safe">Safe</span></td><td>&quot;Hi, Bixby&quot; voice wake-up.</td></tr>
+<tr data-s="bixby settings com.samsung.android.app.settings.bixby"><td><a href="pkg/com.samsung.android.app.settings.bixby.html">Bixby settings</a></td><td><code>com.samsung.android.app.settings.bixby</code></td><td><span class="badge b-caution">Caution</span></td><td>Bixby options in Settings.</td></tr>
+<tr data-s="bixby vision framework com.samsung.android.bixbyvision.framework"><td><a href="pkg/com.samsung.android.bixbyvision.framework.html">Bixby Vision framework</a></td><td><code>com.samsung.android.bixbyvision.framework</code></td><td><span class="badge b-caution">Caution</span></td><td>Bixby Vision and some scan/recognition tools in Camera and Gallery.</td></tr>
+<tr data-s="modes and routines com.samsung.android.app.routines"><td><a href="pkg/com.samsung.android.app.routines.html">Modes and Routines</a></td><td><code>com.samsung.android.app.routines</code></td><td><span class="badge b-caution">Caution</span></td><td>Modes (Sleep, Driving, Work...) and any routines you set up.</td></tr>
+<tr data-s="samsung voice input com.samsung.android.svoiceime"><td><a href="pkg/com.samsung.android.svoiceime.html">Samsung voice input</a></td><td><code>com.samsung.android.svoiceime</code></td><td><span class="badge b-caution">Caution</span></td><td>Voice typing from the Samsung Keyboard (Google voice typing still works if installed).</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="samsung-extras">
+<h3>Samsung extras <span class="count">(53)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="air command com.samsung.android.aircommandmanager"><td><a href="pkg/com.samsung.android.aircommandmanager.html">Air command</a></td><td><code>com.samsung.android.aircommandmanager</code></td><td><span class="badge b-safe">Safe</span></td><td>Air command menu on S Pen models.</td></tr>
+<tr data-s="apps edge panel com.samsung.android.app.appsedge"><td><a href="pkg/com.samsung.android.app.appsedge.html">Apps edge panel</a></td><td><code>com.samsung.android.app.appsedge</code></td><td><span class="badge b-safe">Safe</span></td><td>Apps edge panel.</td></tr>
+<tr data-s="beacon manager com.samsung.android.beaconmanager"><td><a href="pkg/com.samsung.android.beaconmanager.html">Beacon manager</a></td><td><code>com.samsung.android.beaconmanager</code></td><td><span class="badge b-safe">Safe</span></td><td>Nearby device pop-ups.</td></tr>
+<tr data-s="call background com.samsung.android.callbgprovider"><td><a href="pkg/com.samsung.android.callbgprovider.html">Call background</a></td><td><code>com.samsung.android.callbgprovider</code></td><td><span class="badge b-safe">Safe</span></td><td>Custom call backgrounds.</td></tr>
+<tr data-s="clipboard edge panel com.samsung.android.app.clipboardedge"><td><a href="pkg/com.samsung.android.app.clipboardedge.html">Clipboard edge panel</a></td><td><code>com.samsung.android.app.clipboardedge</code></td><td><span class="badge b-safe">Safe</span></td><td>Clipboard edge panel (keyboard clipboard still works).</td></tr>
+<tr data-s="customization service com.samsung.android.rubin.app"><td><a href="pkg/com.samsung.android.rubin.app.html">Customization Service</a></td><td><code>com.samsung.android.rubin.app</code></td><td><span class="badge b-safe">Safe</span></td><td>Personalized suggestions in Samsung apps.</td></tr>
+<tr data-s="device connect easy setup com.samsung.android.easysetup"><td><a href="pkg/com.samsung.android.easysetup.html">Device connect easy setup</a></td><td><code>com.samsung.android.easysetup</code></td><td><span class="badge b-safe">Safe</span></td><td>Automatic pairing pop-ups (manual Bluetooth pairing still works).</td></tr>
+<tr data-s="dual messenger com.samsung.android.da.daagent"><td><a href="pkg/com.samsung.android.da.daagent.html">Dual Messenger</a></td><td><code>com.samsung.android.da.daagent</code></td><td><span class="badge b-safe">Safe</span></td><td>Dual Messenger (second copies of apps).</td></tr>
+<tr data-s="gallery stories com.samsung.storyservice"><td><a href="pkg/com.samsung.storyservice.html">Gallery stories</a></td><td><code>com.samsung.storyservice</code></td><td><span class="badge b-safe">Safe</span></td><td>Gallery Stories.</td></tr>
+<tr data-s="live message com.samsung.android.service.livedrawing"><td><a href="pkg/com.samsung.android.service.livedrawing.html">Live message</a></td><td><code>com.samsung.android.service.livedrawing</code></td><td><span class="badge b-safe">Safe</span></td><td>Live message drawings.</td></tr>
+<tr data-s="network storage manager com.samsung.android.app.networkstoragemanager"><td><a href="pkg/com.samsung.android.app.networkstoragemanager.html">Network storage manager</a></td><td><code>com.samsung.android.app.networkstoragemanager</code></td><td><span class="badge b-safe">Safe</span></td><td>Network storage in My Files.</td></tr>
+<tr data-s="one-handed mode com.sec.android.easyonehand"><td><a href="pkg/com.sec.android.easyonehand.html">One-handed mode</a></td><td><code>com.sec.android.easyonehand</code></td><td><span class="badge b-safe">Safe</span></td><td>One-handed mode.</td></tr>
+<tr data-s="online user manual com.sec.android.widgetapp.webmanual"><td><a href="pkg/com.sec.android.widgetapp.webmanual.html">Online user manual</a></td><td><code>com.sec.android.widgetapp.webmanual</code></td><td><span class="badge b-safe">Safe</span></td><td>User manual link.</td></tr>
+<tr data-s="parental controls com.samsung.android.app.parentalcare"><td><a href="pkg/com.samsung.android.app.parentalcare.html">Parental controls</a></td><td><code>com.samsung.android.app.parentalcare</code></td><td><span class="badge b-safe">Safe</span></td><td>Parental controls entry in Settings.</td></tr>
+<tr data-s="people edge panel com.samsung.android.service.peoplestripe"><td><a href="pkg/com.samsung.android.service.peoplestripe.html">People edge panel</a></td><td><code>com.samsung.android.service.peoplestripe</code></td><td><span class="badge b-safe">Safe</span></td><td>People edge panel.</td></tr>
+<tr data-s="picture frame widget com.samsung.android.widget.pictureframe"><td><a href="pkg/com.samsung.android.widget.pictureframe.html">Picture frame widget</a></td><td><code>com.samsung.android.widget.pictureframe</code></td><td><span class="badge b-safe">Safe</span></td><td>Picture frame widget.</td></tr>
+<tr data-s="private share com.samsung.android.privateshare"><td><a href="pkg/com.samsung.android.privateshare.html">Private Share</a></td><td><code>com.samsung.android.privateshare</code></td><td><span class="badge b-safe">Safe</span></td><td>Private Share.</td></tr>
+<tr data-s="samsung dex for pc com.sec.android.app.dexonpc"><td><a href="pkg/com.sec.android.app.dexonpc.html">Samsung DeX for PC</a></td><td><code>com.sec.android.app.dexonpc</code></td><td><span class="badge b-safe">Safe</span></td><td>DeX for PC.</td></tr>
+<tr data-s="samsung dictionary com.diotek.sec.lookup.dictionary"><td><a href="pkg/com.diotek.sec.lookup.dictionary.html">Samsung Dictionary</a></td><td><code>com.diotek.sec.lookup.dictionary</code></td><td><span class="badge b-safe">Safe</span></td><td>Word lookup in Samsung apps.</td></tr>
+<tr data-s="samsung free / samsung daily com.samsung.android.app.spage"><td><a href="pkg/com.samsung.android.app.spage.html">Samsung Free / Samsung Daily</a></td><td><code>com.samsung.android.app.spage</code></td><td><span class="badge b-safe">Safe</span></td><td>The swipe-left feed panel on the home screen.</td></tr>
+<tr data-s="samsung global goals com.samsung.sree"><td><a href="pkg/com.samsung.sree.html">Samsung Global Goals</a></td><td><code>com.samsung.sree</code></td><td><span class="badge b-safe">Safe</span></td><td>Global Goals app and its wallpapers.</td></tr>
+<tr data-s="samsung kids com.sec.android.app.kidshome"><td><a href="pkg/com.sec.android.app.kidshome.html">Samsung Kids</a></td><td><code>com.sec.android.app.kidshome</code></td><td><span class="badge b-safe">Safe</span></td><td>Samsung Kids mode.</td></tr>
+<tr data-s="samsung kids installer com.samsung.android.kidsinstaller"><td><a href="pkg/com.samsung.android.kidsinstaller.html">Samsung Kids installer</a></td><td><code>com.samsung.android.kidsinstaller</code></td><td><span class="badge b-safe">Safe</span></td><td>Samsung Kids setup.</td></tr>
+<tr data-s="samsung notes com.samsung.android.app.notes"><td><a href="pkg/com.samsung.android.app.notes.html">Samsung Notes</a></td><td><code>com.samsung.android.app.notes</code></td><td><span class="badge b-safe">Safe</span></td><td>Samsung Notes (export your notes first).</td></tr>
+<tr data-s="samsung reminder com.samsung.android.app.reminder"><td><a href="pkg/com.samsung.android.app.reminder.html">Samsung Reminder</a></td><td><code>com.samsung.android.app.reminder</code></td><td><span class="badge b-safe">Safe</span></td><td>Samsung Reminder and its reminders.</td></tr>
+<tr data-s="samsung tips com.samsung.android.app.tips"><td><a href="pkg/com.samsung.android.app.tips.html">Samsung Tips</a></td><td><code>com.samsung.android.app.tips</code></td><td><span class="badge b-safe">Safe</span></td><td>Tips notifications and the Tips app.</td></tr>
+<tr data-s="samsung tv plus com.samsung.android.tvplus"><td><a href="pkg/com.samsung.android.tvplus.html">Samsung TV Plus</a></td><td><code>com.samsung.android.tvplus</code></td><td><span class="badge b-safe">Safe</span></td><td>Samsung TV Plus.</td></tr>
+<tr data-s="separate app sound com.samsung.android.setting.multisound"><td><a href="pkg/com.samsung.android.setting.multisound.html">Separate app sound</a></td><td><code>com.samsung.android.setting.multisound</code></td><td><span class="badge b-safe">Safe</span></td><td>Separate app sound.</td></tr>
+<tr data-s="smart view com.samsung.android.smartmirroring"><td><a href="pkg/com.samsung.android.smartmirroring.html">Smart View</a></td><td><code>com.samsung.android.smartmirroring</code></td><td><span class="badge b-safe">Safe</span></td><td>Smart View screen mirroring.</td></tr>
+<tr data-s="sticker center com.samsung.android.stickercenter"><td><a href="pkg/com.samsung.android.stickercenter.html">Sticker center</a></td><td><code>com.samsung.android.stickercenter</code></td><td><span class="badge b-safe">Safe</span></td><td>Downloadable stickers.</td></tr>
+<tr data-s="tasks edge panel com.samsung.android.app.taskedge"><td><a href="pkg/com.samsung.android.app.taskedge.html">Tasks edge panel</a></td><td><code>com.samsung.android.app.taskedge</code></td><td><span class="badge b-safe">Safe</span></td><td>Tasks edge panel.</td></tr>
+<tr data-s="blockchain keystore com.samsung.android.coldwalletservice"><td><a href="pkg/com.samsung.android.coldwalletservice.html">Blockchain Keystore</a></td><td><code>com.samsung.android.coldwalletservice</code></td><td><span class="badge b-caution">Caution</span></td><td>Samsung Blockchain Keystore and wallets that depend on it.</td></tr>
+<tr data-s="call &amp; text on other devices com.samsung.android.mdecservice"><td><a href="pkg/com.samsung.android.mdecservice.html">Call &amp; text on other devices</a></td><td><code>com.samsung.android.mdecservice</code></td><td><span class="badge b-caution">Caution</span></td><td>Calls and texts on other Samsung devices.</td></tr>
+<tr data-s="digital key time sync com.samsung.android.dck.timesync"><td><a href="pkg/com.samsung.android.dck.timesync.html">Digital Key time sync</a></td><td><code>com.samsung.android.dck.timesync</code></td><td><span class="badge b-caution">Caution</span></td><td>Digital car key.</td></tr>
+<tr data-s="digital wellbeing com.samsung.android.forest"><td><a href="pkg/com.samsung.android.forest.html">Digital Wellbeing</a></td><td><code>com.samsung.android.forest</code></td><td><span class="badge b-caution">Caution</span></td><td>Screen time, app timers, Focus mode and bedtime settings.</td></tr>
+<tr data-s="dynamic lock screen com.samsung.android.dynamiclock"><td><a href="pkg/com.samsung.android.dynamiclock.html">Dynamic Lock screen</a></td><td><code>com.samsung.android.dynamiclock</code></td><td><span class="badge b-caution">Caution</span></td><td>Dynamic lock screen wallpapers.</td></tr>
+<tr data-s="galaxy friends com.samsung.android.mateagent"><td><a href="pkg/com.samsung.android.mateagent.html">Galaxy Friends</a></td><td><code>com.samsung.android.mateagent</code></td><td><span class="badge b-caution">Caution</span></td><td>Nothing listed</td></tr>
+<tr data-s="galaxy wearable com.samsung.android.app.watchmanager"><td><a href="pkg/com.samsung.android.app.watchmanager.html">Galaxy Wearable</a></td><td><code>com.samsung.android.app.watchmanager</code></td><td><span class="badge b-caution">Caution</span></td><td>Managing Galaxy Watch/Buds settings and updates.</td></tr>
+<tr data-s="galaxy wearable stub com.samsung.android.app.watchmanagerstub"><td><a href="pkg/com.samsung.android.app.watchmanagerstub.html">Galaxy Wearable stub</a></td><td><code>com.samsung.android.app.watchmanagerstub</code></td><td><span class="badge b-caution">Caution</span></td><td>Automatic Galaxy Wearable download; install it from the store if you get a watch.</td></tr>
+<tr data-s="link to windows service com.samsung.android.mdx"><td><a href="pkg/com.samsung.android.mdx.html">Link to Windows service</a></td><td><code>com.samsung.android.mdx</code></td><td><span class="badge b-caution">Caution</span></td><td>Link to Windows / Phone Link.</td></tr>
+<tr data-s="quick share com.samsung.android.app.sharelive"><td><a href="pkg/com.samsung.android.app.sharelive.html">Quick Share</a></td><td><code>com.samsung.android.app.sharelive</code></td><td><span class="badge b-caution">Caution</span></td><td>Quick Share sending and receiving.</td></tr>
+<tr data-s="samsung finder com.samsung.android.app.galaxyfinder"><td><a href="pkg/com.samsung.android.app.galaxyfinder.html">Samsung Finder</a></td><td><code>com.samsung.android.app.galaxyfinder</code></td><td><span class="badge b-caution">Caution</span></td><td>Searching from the app drawer.</td></tr>
+<tr data-s="samsung members com.samsung.android.voc"><td><a href="pkg/com.samsung.android.voc.html">Samsung Members</a></td><td><code>com.samsung.android.voc</code></td><td><span class="badge b-caution">Caution</span></td><td>Samsung Members app, its diagnostics and error reporting.</td></tr>
+<tr data-s="samsung text-to-speech com.samsung.smt"><td><a href="pkg/com.samsung.SMT.html">Samsung text-to-speech</a></td><td><code>com.samsung.SMT</code></td><td><span class="badge b-caution">Caution</span></td><td>Spoken output if Samsung TTS is your default engine.</td></tr>
+<tr data-s="samsung weather com.sec.android.daemonapp"><td><a href="pkg/com.sec.android.daemonapp.html">Samsung Weather</a></td><td><code>com.sec.android.daemonapp</code></td><td><span class="badge b-caution">Caution</span></td><td>Weather widget and weather on the lock screen/Always On Display.</td></tr>
+<tr data-s="secure wi-fi com.samsung.android.fast"><td><a href="pkg/com.samsung.android.fast.html">Secure Wi-Fi</a></td><td><code>com.samsung.android.fast</code></td><td><span class="badge b-caution">Caution</span></td><td>Secure Wi-Fi VPN.</td></tr>
+<tr data-s="smart call com.samsung.android.smartcallprovider"><td><a href="pkg/com.samsung.android.smartcallprovider.html">Smart Call</a></td><td><code>com.samsung.android.smartcallprovider</code></td><td><span class="badge b-caution">Caution</span></td><td>Caller ID and spam warnings.</td></tr>
+<tr data-s="smart suggestions com.samsung.android.smartsuggestions"><td><a href="pkg/com.samsung.android.smartsuggestions.html">Smart suggestions</a></td><td><code>com.samsung.android.smartsuggestions</code></td><td><span class="badge b-caution">Caution</span></td><td>App/action suggestions.</td></tr>
+<tr data-s="smartthings com.samsung.android.oneconnect"><td><a href="pkg/com.samsung.android.oneconnect.html">SmartThings</a></td><td><code>com.samsung.android.oneconnect</code></td><td><span class="badge b-caution">Caution</span></td><td>SmartThings and its quick panel devices.</td></tr>
+<tr data-s="smartthings find / smarttag service com.samsung.android.service.tagservice"><td><a href="pkg/com.samsung.android.service.tagservice.html">SmartThings Find / SmartTag service</a></td><td><code>com.samsung.android.service.tagservice</code></td><td><span class="badge b-caution">Caution</span></td><td>SmartTag tracking and offline finding.</td></tr>
+<tr data-s="always on display com.samsung.android.app.aodservice"><td><a href="pkg/com.samsung.android.app.aodservice.html">Always On Display</a></td><td><code>com.samsung.android.app.aodservice</code></td><td><span class="badge b-expert">Expert</span></td><td>Always On Display and some lock-screen clock options.</td></tr>
+<tr data-s="samsung internet com.sec.android.app.sbrowser"><td><a href="pkg/com.sec.android.app.sbrowser.html">Samsung Internet</a></td><td><code>com.sec.android.app.sbrowser</code></td><td><span class="badge b-expert">Expert</span></td><td>Opening web links if no other browser is installed.</td></tr>
+<tr data-s="samsung talkback com.samsung.android.accessibility.talkback"><td><a href="pkg/com.samsung.android.accessibility.talkback.html">Samsung TalkBack</a></td><td><code>com.samsung.android.accessibility.talkback</code></td><td><span class="badge b-expert">Expert</span></td><td>Screen reader (do not remove if you rely on it).</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="samsung-services">
+<h3>Samsung services <span class="count">(28)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="device protection com.samsung.android.sm.devicesecurity"><td><a href="pkg/com.samsung.android.sm.devicesecurity.html">Device protection</a></td><td><code>com.samsung.android.sm.devicesecurity</code></td><td><span class="badge b-safe">Safe</span></td><td>Malware scan in Device care.</td></tr>
+<tr data-s="device quality agent com.samsung.android.dqagent"><td><a href="pkg/com.samsung.android.dqagent.html">Device quality agent</a></td><td><code>com.samsung.android.dqagent</code></td><td><span class="badge b-caution">Caution</span></td><td>Nothing listed</td></tr>
+<tr data-s="diagnostic monitoring agent com.sec.android.diagmonagent"><td><a href="pkg/com.sec.android.diagmonagent.html">Diagnostic monitoring agent</a></td><td><code>com.sec.android.diagmonagent</code></td><td><span class="badge b-caution">Caution</span></td><td>Samsung error reporting.</td></tr>
+<tr data-s="knox analytics uploader com.samsung.android.knox.analytics.uploader"><td><a href="pkg/com.samsung.android.knox.analytics.uploader.html">Knox analytics uploader</a></td><td><code>com.samsung.android.knox.analytics.uploader</code></td><td><span class="badge b-caution">Caution</span></td><td>Nothing listed</td></tr>
+<tr data-s="samsung experience service com.samsung.android.mobileservice"><td><a href="pkg/com.samsung.android.mobileservice.html">Samsung Experience Service</a></td><td><code>com.samsung.android.mobileservice</code></td><td><span class="badge b-caution">Caution</span></td><td>Shared albums, family sharing and some Samsung account features.</td></tr>
+<tr data-s="samsung pay watch plugin com.samsung.android.samsungpay.gear"><td><a href="pkg/com.samsung.android.samsungpay.gear.html">Samsung Pay watch plugin</a></td><td><code>com.samsung.android.samsungpay.gear</code></td><td><span class="badge b-caution">Caution</span></td><td>Samsung Pay on a Galaxy Watch.</td></tr>
+<tr data-s="visit in com.samsung.android.ipsgeofence"><td><a href="pkg/com.samsung.android.ipsgeofence.html">Visit In</a></td><td><code>com.samsung.android.ipsgeofence</code></td><td><span class="badge b-caution">Caution</span></td><td>Location-triggered suggestions.</td></tr>
+<tr data-s="find my mobile com.samsung.android.fmm"><td><a href="pkg/com.samsung.android.fmm.html">Find My Mobile</a></td><td><code>com.samsung.android.fmm</code></td><td><span class="badge b-expert">Expert</span></td><td>Samsung remote locate/lock/wipe (Google Find My Device still works).</td></tr>
+<tr data-s="galaxy store com.sec.android.app.samsungapps"><td><a href="pkg/com.sec.android.app.samsungapps.html">Galaxy Store</a></td><td><code>com.sec.android.app.samsungapps</code></td><td><span class="badge b-expert">Expert</span></td><td>Updates for Samsung apps delivered through the Galaxy Store, and Good Lock.</td></tr>
+<tr data-s="galaxy themes com.samsung.android.themestore"><td><a href="pkg/com.samsung.android.themestore.html">Galaxy Themes</a></td><td><code>com.samsung.android.themestore</code></td><td><span class="badge b-expert">Expert</span></td><td>Galaxy Themes; switch back to the default theme before removing.</td></tr>
+<tr data-s="knox enrollment service com.sec.enterprise.knox.cloudmdm.smdms"><td><a href="pkg/com.sec.enterprise.knox.cloudmdm.smdms.html">Knox enrollment service</a></td><td><code>com.sec.enterprise.knox.cloudmdm.smdms</code></td><td><span class="badge b-expert">Expert</span></td><td>Company Knox enrollment (do not remove on a work-managed phone).</td></tr>
+<tr data-s="samsung account com.osp.app.signin"><td><a href="pkg/com.osp.app.signin.html">Samsung account</a></td><td><code>com.osp.app.signin</code></td><td><span class="badge b-expert">Expert</span></td><td>Samsung account, Galaxy Store, Samsung Cloud, Find My Mobile, Pass, Pay and Themes.</td></tr>
+<tr data-s="samsung checkout com.sec.android.app.billing"><td><a href="pkg/com.sec.android.app.billing.html">Samsung Checkout</a></td><td><code>com.sec.android.app.billing</code></td><td><span class="badge b-expert">Expert</span></td><td>Paid apps and themes from the Galaxy Store.</td></tr>
+<tr data-s="samsung cloud com.samsung.android.scloud"><td><a href="pkg/com.samsung.android.scloud.html">Samsung Cloud</a></td><td><code>com.samsung.android.scloud</code></td><td><span class="badge b-expert">Expert</span></td><td>Samsung Cloud backup/restore and sync of Samsung apps.</td></tr>
+<tr data-s="samsung pass com.samsung.android.samsungpass"><td><a href="pkg/com.samsung.android.samsungpass.html">Samsung Pass</a></td><td><code>com.samsung.android.samsungpass</code></td><td><span class="badge b-expert">Expert</span></td><td>Saved Samsung Pass logins and biometric sign-in.</td></tr>
+<tr data-s="samsung pass autofill com.samsung.android.samsungpassautofill"><td><a href="pkg/com.samsung.android.samsungpassautofill.html">Samsung Pass autofill</a></td><td><code>com.samsung.android.samsungpassautofill</code></td><td><span class="badge b-expert">Expert</span></td><td>Samsung Pass autofill.</td></tr>
+<tr data-s="samsung pay framework com.samsung.android.spayfw"><td><a href="pkg/com.samsung.android.spayfw.html">Samsung Pay framework</a></td><td><code>com.samsung.android.spayfw</code></td><td><span class="badge b-expert">Expert</span></td><td>Samsung Pay/Wallet payments.</td></tr>
+<tr data-s="samsung wallet / pay com.samsung.android.spay"><td><a href="pkg/com.samsung.android.spay.html">Samsung Wallet / Pay</a></td><td><code>com.samsung.android.spay</code></td><td><span class="badge b-expert">Expert</span></td><td>Tap-to-pay with Samsung Wallet and stored cards/passes.</td></tr>
+<tr data-s="secure folder com.samsung.knox.securefolder"><td><a href="pkg/com.samsung.knox.securefolder.html">Secure Folder</a></td><td><code>com.samsung.knox.securefolder</code></td><td><span class="badge b-expert">Expert</span></td><td>Access to everything inside Secure Folder until restored.</td></tr>
+<tr data-s="smart switch com.sec.android.easymover"><td><a href="pkg/com.sec.android.easyMover.html">Smart Switch</a></td><td><code>com.sec.android.easyMover</code></td><td><span class="badge b-expert">Expert</span></td><td>Moving data with Smart Switch.</td></tr>
+<tr data-s="smart switch agent com.sec.android.easymover.agent"><td><a href="pkg/com.sec.android.easyMover.Agent.html">Smart Switch agent</a></td><td><code>com.sec.android.easyMover.Agent</code></td><td><span class="badge b-expert">Expert</span></td><td>Smart Switch transfers and PC backups.</td></tr>
+<tr data-s="smart switch assistant com.samsung.android.smartswitchassistant"><td><a href="pkg/com.samsung.android.smartswitchassistant.html">Smart Switch assistant</a></td><td><code>com.samsung.android.smartswitchassistant</code></td><td><span class="badge b-expert">Expert</span></td><td>Smart Switch transfers.</td></tr>
+<tr data-s="device care com.samsung.android.lool"><td><a href="pkg/com.samsung.android.lool.html">Device care</a></td><td><code>com.samsung.android.lool</code></td><td><span class="badge b-never">Do not remove</span></td><td>Battery and Device care settings; battery protection options.</td></tr>
+<tr data-s="device health manager service com.sec.android.sdhms"><td><a href="pkg/com.sec.android.sdhms.html">Device Health Manager Service</a></td><td><code>com.sec.android.sdhms</code></td><td><span class="badge b-never">Do not remove</span></td><td>Thermal and battery management; may cause overheating or battery drain.</td></tr>
+<tr data-s="knox container core com.samsung.android.knox.containercore"><td><a href="pkg/com.samsung.android.knox.containercore.html">Knox container core</a></td><td><code>com.samsung.android.knox.containercore</code></td><td><span class="badge b-never">Do not remove</span></td><td>Secure Folder and work profiles.</td></tr>
+<tr data-s="knox guard com.samsung.android.kgclient"><td><a href="pkg/com.samsung.android.kgclient.html">Knox Guard</a></td><td><code>com.samsung.android.kgclient</code></td><td><span class="badge b-never">Do not remove</span></td><td>Can lock the phone.</td></tr>
+<tr data-s="software update com.wssyncmldm"><td><a href="pkg/com.wssyncmldm.html">Software update</a></td><td><code>com.wssyncmldm</code></td><td><span class="badge b-never">Do not remove</span></td><td>Android/One UI system and security updates.</td></tr>
+<tr data-s="software update agent com.sec.android.soagent"><td><a href="pkg/com.sec.android.soagent.html">Software update agent</a></td><td><code>com.sec.android.soagent</code></td><td><span class="badge b-never">Do not remove</span></td><td>System and security updates.</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="google-extras">
+<h3>Google extras <span class="count">(30)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="&quot;ok google&quot; enrollment com.android.hotwordenrollment.okgoogle"><td><a href="pkg/com.android.hotwordenrollment.okgoogle.html">&quot;OK Google&quot; enrollment</a></td><td><code>com.android.hotwordenrollment.okgoogle</code></td><td><span class="badge b-safe">Safe</span></td><td>&quot;Hey Google&quot; voice match setup.</td></tr>
+<tr data-s="&quot;ok google&quot; enrollment (extra) com.android.hotwordenrollment.xgoogle"><td><a href="pkg/com.android.hotwordenrollment.xgoogle.html">&quot;OK Google&quot; enrollment (extra)</a></td><td><code>com.android.hotwordenrollment.xgoogle</code></td><td><span class="badge b-safe">Safe</span></td><td>&quot;Hey Google&quot; voice match setup.</td></tr>
+<tr data-s="gmail com.google.android.gm"><td><a href="pkg/com.google.android.gm.html">Gmail</a></td><td><code>com.google.android.gm</code></td><td><span class="badge b-safe">Safe</span></td><td>Gmail app.</td></tr>
+<tr data-s="google feedback com.google.android.feedback"><td><a href="pkg/com.google.android.feedback.html">Google feedback</a></td><td><code>com.google.android.feedback</code></td><td><span class="badge b-safe">Safe</span></td><td>Google crash/feedback reports.</td></tr>
+<tr data-s="google location history com.google.android.gms.location.history"><td><a href="pkg/com.google.android.gms.location.history.html">Google Location History</a></td><td><code>com.google.android.gms.location.history</code></td><td><span class="badge b-safe">Safe</span></td><td>Google Maps Timeline recording.</td></tr>
+<tr data-s="google play games com.google.android.play.games"><td><a href="pkg/com.google.android.play.games.html">Google Play Games</a></td><td><code>com.google.android.play.games</code></td><td><span class="badge b-safe">Safe</span></td><td>Play Games app (games still run; some cloud-save prompts may appear).</td></tr>
+<tr data-s="google play services for ar com.google.ar.core"><td><a href="pkg/com.google.ar.core.html">Google Play Services for AR</a></td><td><code>com.google.ar.core</code></td><td><span class="badge b-safe">Safe</span></td><td>AR features in apps that need ARCore.</td></tr>
+<tr data-s="google tv com.google.android.videos"><td><a href="pkg/com.google.android.videos.html">Google TV</a></td><td><code>com.google.android.videos</code></td><td><span class="badge b-safe">Safe</span></td><td>Google TV app.</td></tr>
+<tr data-s="print service recommendation com.google.android.printservice.recommendation"><td><a href="pkg/com.google.android.printservice.recommendation.html">Print service recommendation</a></td><td><code>com.google.android.printservice.recommendation</code></td><td><span class="badge b-safe">Safe</span></td><td>Printer plug-in suggestions.</td></tr>
+<tr data-s="youtube com.google.android.youtube"><td><a href="pkg/com.google.android.youtube.html">YouTube</a></td><td><code>com.google.android.youtube</code></td><td><span class="badge b-safe">Safe</span></td><td>YouTube app.</td></tr>
+<tr data-s="youtube music com.google.android.apps.youtube.music"><td><a href="pkg/com.google.android.apps.youtube.music.html">YouTube Music</a></td><td><code>com.google.android.apps.youtube.music</code></td><td><span class="badge b-safe">Safe</span></td><td>YouTube Music app.</td></tr>
+<tr data-s="android auto com.google.android.projection.gearhead"><td><a href="pkg/com.google.android.projection.gearhead.html">Android Auto</a></td><td><code>com.google.android.projection.gearhead</code></td><td><span class="badge b-caution">Caution</span></td><td>Android Auto in the car.</td></tr>
+<tr data-s="device health services com.google.android.apps.turbo"><td><a href="pkg/com.google.android.apps.turbo.html">Device Health Services</a></td><td><code>com.google.android.apps.turbo</code></td><td><span class="badge b-caution">Caution</span></td><td>Battery time-remaining estimates from Google.</td></tr>
+<tr data-s="google assistant shortcut com.google.android.apps.googleassistant"><td><a href="pkg/com.google.android.apps.googleassistant.html">Google Assistant shortcut</a></td><td><code>com.google.android.apps.googleassistant</code></td><td><span class="badge b-caution">Caution</span></td><td>The Assistant app icon.</td></tr>
+<tr data-s="google gemini com.google.android.apps.bard"><td><a href="pkg/com.google.android.apps.bard.html">Google Gemini</a></td><td><code>com.google.android.apps.bard</code></td><td><span class="badge b-caution">Caution</span></td><td>Gemini app.</td></tr>
+<tr data-s="google maps com.google.android.apps.maps"><td><a href="pkg/com.google.android.apps.maps.html">Google Maps</a></td><td><code>com.google.android.apps.maps</code></td><td><span class="badge b-caution">Caution</span></td><td>Google Maps and map previews in some apps.</td></tr>
+<tr data-s="google meet (duo) com.google.android.apps.tachyon"><td><a href="pkg/com.google.android.apps.tachyon.html">Google Meet (Duo)</a></td><td><code>com.google.android.apps.tachyon</code></td><td><span class="badge b-caution">Caution</span></td><td>Google Meet/Duo calls and the video-call button in the dialer.</td></tr>
+<tr data-s="google restore com.google.android.apps.restore"><td><a href="pkg/com.google.android.apps.restore.html">Google restore</a></td><td><code>com.google.android.apps.restore</code></td><td><span class="badge b-caution">Caution</span></td><td>Restoring from another Android phone during setup.</td></tr>
+<tr data-s="google wallet com.google.android.apps.walletnfcrel"><td><a href="pkg/com.google.android.apps.walletnfcrel.html">Google Wallet</a></td><td><code>com.google.android.apps.walletnfcrel</code></td><td><span class="badge b-caution">Caution</span></td><td>Google Pay tap-to-pay and stored passes.</td></tr>
+<tr data-s="android system intelligence com.google.android.as"><td><a href="pkg/com.google.android.as.html">Android System Intelligence</a></td><td><code>com.google.android.as</code></td><td><span class="badge b-expert">Expert</span></td><td>Smart text selection, Live Caption and on-device suggestions.</td></tr>
+<tr data-s="google app com.google.android.googlequicksearchbox"><td><a href="pkg/com.google.android.googlequicksearchbox.html">Google app</a></td><td><code>com.google.android.googlequicksearchbox</code></td><td><span class="badge b-expert">Expert</span></td><td>Google Assistant, &quot;Hey Google&quot;, Google search widget and Google voice typing.</td></tr>
+<tr data-s="google chrome com.android.chrome"><td><a href="pkg/com.android.chrome.html">Google Chrome</a></td><td><code>com.android.chrome</code></td><td><span class="badge b-expert">Expert</span></td><td>Opening web links if no other browser is installed.</td></tr>
+<tr data-s="speech recognition &amp; synthesis com.google.android.tts"><td><a href="pkg/com.google.android.tts.html">Speech Recognition &amp; Synthesis</a></td><td><code>com.google.android.tts</code></td><td><span class="badge b-expert">Expert</span></td><td>Spoken navigation and read-aloud in apps that use Google TTS.</td></tr>
+<tr data-s="android system webview com.google.android.webview"><td><a href="pkg/com.google.android.webview.html">Android System WebView</a></td><td><code>com.google.android.webview</code></td><td><span class="badge b-never">Do not remove</span></td><td>Many apps crash or show blank pages.</td></tr>
+<tr data-s="files picker com.google.android.documentsui"><td><a href="pkg/com.google.android.documentsui.html">Files picker</a></td><td><code>com.google.android.documentsui</code></td><td><span class="badge b-never">Do not remove</span></td><td>Choosing files in many apps.</td></tr>
+<tr data-s="google play services com.google.android.gms"><td><a href="pkg/com.google.android.gms.html">Google Play services</a></td><td><code>com.google.android.gms</code></td><td><span class="badge b-never">Do not remove</span></td><td>Play Store, Google sign-in, notifications in many apps, location.</td></tr>
+<tr data-s="google play store com.android.vending"><td><a href="pkg/com.android.vending.html">Google Play Store</a></td><td><code>com.android.vending</code></td><td><span class="badge b-never">Do not remove</span></td><td>Installing and updating apps.</td></tr>
+<tr data-s="google services framework com.google.android.gsf"><td><a href="pkg/com.google.android.gsf.html">Google Services Framework</a></td><td><code>com.google.android.gsf</code></td><td><span class="badge b-never">Do not remove</span></td><td>Google account, Play Store and push notifications.</td></tr>
+<tr data-s="google setup wizard com.google.android.setupwizard"><td><a href="pkg/com.google.android.setupwizard.html">Google setup wizard</a></td><td><code>com.google.android.setupwizard</code></td><td><span class="badge b-never">Do not remove</span></td><td>Setup after a reset; may block startup.</td></tr>
+<tr data-s="wireless emergency alerts com.google.android.cellbroadcastreceiver"><td><a href="pkg/com.google.android.cellbroadcastreceiver.html">Wireless emergency alerts</a></td><td><code>com.google.android.cellbroadcastreceiver</code></td><td><span class="badge b-never">Do not remove</span></td><td>Emergency alerts (legally required in some countries).</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="games-ar">
+<h3>Games &amp; AR <span class="count">(10)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="ar doodle com.samsung.android.ardrawing"><td><a href="pkg/com.samsung.android.ardrawing.html">AR Doodle</a></td><td><code>com.samsung.android.ardrawing</code></td><td><span class="badge b-safe">Safe</span></td><td>AR Doodle.</td></tr>
+<tr data-s="ar doodle service com.sec.android.autodoodle.service"><td><a href="pkg/com.sec.android.autodoodle.service.html">AR Doodle service</a></td><td><code>com.sec.android.autodoodle.service</code></td><td><span class="badge b-safe">Safe</span></td><td>AR Doodle.</td></tr>
+<tr data-s="ar emoji com.samsung.android.aremoji"><td><a href="pkg/com.samsung.android.aremoji.html">AR Emoji</a></td><td><code>com.samsung.android.aremoji</code></td><td><span class="badge b-safe">Safe</span></td><td>AR Emoji camera and stickers.</td></tr>
+<tr data-s="ar emoji editor com.samsung.android.aremojieditor"><td><a href="pkg/com.samsung.android.aremojieditor.html">AR Emoji Editor</a></td><td><code>com.samsung.android.aremojieditor</code></td><td><span class="badge b-safe">Safe</span></td><td>Editing AR Emoji avatars.</td></tr>
+<tr data-s="ar emoji stickers com.samsung.android.app.camera.sticker.facearavatar.preload"><td><a href="pkg/com.samsung.android.app.camera.sticker.facearavatar.preload.html">AR Emoji stickers</a></td><td><code>com.samsung.android.app.camera.sticker.facearavatar.preload</code></td><td><span class="badge b-safe">Safe</span></td><td>AR Emoji sticker packs.</td></tr>
+<tr data-s="ar zone com.samsung.android.arzone"><td><a href="pkg/com.samsung.android.arzone.html">AR Zone</a></td><td><code>com.samsung.android.arzone</code></td><td><span class="badge b-safe">Safe</span></td><td>AR Zone.</td></tr>
+<tr data-s="game booster com.samsung.android.game.gametools"><td><a href="pkg/com.samsung.android.game.gametools.html">Game Booster</a></td><td><code>com.samsung.android.game.gametools</code></td><td><span class="badge b-safe">Safe</span></td><td>In-game toolbar and Game Booster options.</td></tr>
+<tr data-s="game launcher com.samsung.android.game.gamehome"><td><a href="pkg/com.samsung.android.game.gamehome.html">Game Launcher</a></td><td><code>com.samsung.android.game.gamehome</code></td><td><span class="badge b-safe">Safe</span></td><td>Game Launcher (games still work).</td></tr>
+<tr data-s="live stickers com.samsung.android.livestickers"><td><a href="pkg/com.samsung.android.livestickers.html">Live stickers</a></td><td><code>com.samsung.android.livestickers</code></td><td><span class="badge b-safe">Safe</span></td><td>Live stickers.</td></tr>
+<tr data-s="game optimizing service com.samsung.android.game.gos"><td><a href="pkg/com.samsung.android.game.gos.html">Game Optimizing Service</a></td><td><code>com.samsung.android.game.gos</code></td><td><span class="badge b-caution">Caution</span></td><td>Game performance profiles; games may run hotter or with different performance.</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="health-fitness">
+<h3>Health &amp; fitness <span class="count">(2)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="samsung health com.sec.android.app.shealth"><td><a href="pkg/com.sec.android.app.shealth.html">Samsung Health</a></td><td><code>com.sec.android.app.shealth</code></td><td><span class="badge b-caution">Caution</span></td><td>Samsung Health data and Galaxy Watch health syncing.</td></tr>
+<tr data-s="samsung health platform com.samsung.android.service.health"><td><a href="pkg/com.samsung.android.service.health.html">Samsung Health platform</a></td><td><code>com.samsung.android.service.health</code></td><td><span class="badge b-caution">Caution</span></td><td>Samsung Health and watch health syncing.</td></tr>
+</tbody></table></div>
+</section>
+<section class="group" id="other">
+<h3>Other <span class="count">(75)</span></h3>
+<div class="tablewrap"><table>
+<thead><tr><th>App</th><th>Package</th><th>Risk</th><th>What you lose</th></tr></thead>
+<tbody>
+<tr data-s="android easter egg com.android.egg"><td><a href="pkg/com.android.egg.html">Android Easter egg</a></td><td><code>com.android.egg</code></td><td><span class="badge b-safe">Safe</span></td><td>The Easter egg.</td></tr>
+<tr data-s="basic screensaver com.android.dreams.basic"><td><a href="pkg/com.android.dreams.basic.html">Basic screensaver</a></td><td><code>com.android.dreams.basic</code></td><td><span class="badge b-safe">Safe</span></td><td>That screensaver.</td></tr>
+<tr data-s="bookmark provider com.android.bookmarkprovider"><td><a href="pkg/com.android.bookmarkprovider.html">Bookmark provider</a></td><td><code>com.android.bookmarkprovider</code></td><td><span class="badge b-safe">Safe</span></td><td>Nothing listed</td></tr>
+<tr data-s="dynamic system updates com.android.dynsystem"><td><a href="pkg/com.android.dynsystem.html">Dynamic System Updates</a></td><td><code>com.android.dynsystem</code></td><td><span class="badge b-safe">Safe</span></td><td>Dynamic System Updates.</td></tr>
+<tr data-s="nfc tag reader com.android.apps.tag"><td><a href="pkg/com.android.apps.tag.html">NFC tag reader</a></td><td><code>com.android.apps.tag</code></td><td><span class="badge b-safe">Safe</span></td><td>Reading NFC tags without another app (payments unaffected).</td></tr>
+<tr data-s="photo screensaver com.android.dreams.phototable"><td><a href="pkg/com.android.dreams.phototable.html">Photo screensaver</a></td><td><code>com.android.dreams.phototable</code></td><td><span class="badge b-safe">Safe</span></td><td>That screensaver.</td></tr>
+<tr data-s="system tracing com.android.traceur"><td><a href="pkg/com.android.traceur.html">System tracing</a></td><td><code>com.android.traceur</code></td><td><span class="badge b-safe">Safe</span></td><td>System tracing in Developer options.</td></tr>
+<tr data-s="call log backup com.android.calllogbackup"><td><a href="pkg/com.android.calllogbackup.html">Call log backup</a></td><td><code>com.android.calllogbackup</code></td><td><span class="badge b-caution">Caution</span></td><td>Call history in Google backup.</td></tr>
+<tr data-s="default print service com.android.bips"><td><a href="pkg/com.android.bips.html">Default print service</a></td><td><code>com.android.bips</code></td><td><span class="badge b-caution">Caution</span></td><td>Printing without a printer plug-in.</td></tr>
+<tr data-s="live wallpaper picker com.android.wallpaper.livepicker"><td><a href="pkg/com.android.wallpaper.livepicker.html">Live wallpaper picker</a></td><td><code>com.android.wallpaper.livepicker</code></td><td><span class="badge b-caution">Caution</span></td><td>Choosing live wallpapers.</td></tr>
+<tr data-s="samsung clock com.sec.android.app.clockpackage"><td><a href="pkg/com.sec.android.app.clockpackage.html">Samsung Clock</a></td><td><code>com.sec.android.app.clockpackage</code></td><td><span class="badge b-expert">Expert</span></td><td>Alarms and timers.</td></tr>
+<tr data-s="samsung gallery com.sec.android.gallery3d"><td><a href="pkg/com.sec.android.gallery3d.html">Samsung Gallery</a></td><td><code>com.sec.android.gallery3d</code></td><td><span class="badge b-expert">Expert</span></td><td>Viewing photos, including the camera&#x27;s preview thumbnail.</td></tr>
+<tr data-s="samsung messages com.samsung.android.messaging"><td><a href="pkg/com.samsung.android.messaging.html">Samsung Messages</a></td><td><code>com.samsung.android.messaging</code></td><td><span class="badge b-expert">Expert</span></td><td>Reading and sending SMS unless another messaging app is installed and set as default.</td></tr>
+<tr data-s="work profile setup com.android.managedprovisioning"><td><a href="pkg/com.android.managedprovisioning.html">Work profile setup</a></td><td><code>com.android.managedprovisioning</code></td><td><span class="badge b-expert">Expert</span></td><td>Creating work profiles; may affect setup after a reset.</td></tr>
+<tr data-s="android core services com.google.android.ext.services"><td><a href="pkg/com.google.android.ext.services.html">Android core services</a></td><td><code>com.google.android.ext.services</code></td><td><span class="badge b-never">Do not remove</span></td><td>Notifications and system services.</td></tr>
+<tr data-s="android shared library com.google.android.ext.shared"><td><a href="pkg/com.google.android.ext.shared.html">Android shared library</a></td><td><code>com.google.android.ext.shared</code></td><td><span class="badge b-never">Do not remove</span></td><td>System apps that depend on it.</td></tr>
+<tr data-s="app icon badges com.sec.android.provider.badge"><td><a href="pkg/com.sec.android.provider.badge.html">App icon badges</a></td><td><code>com.sec.android.provider.badge</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="biometrics com.samsung.android.biometrics.app.setting"><td><a href="pkg/com.samsung.android.biometrics.app.setting.html">Biometrics</a></td><td><code>com.samsung.android.biometrics.app.setting</code></td><td><span class="badge b-never">Do not remove</span></td><td>Fingerprint/face unlock; lock screen problems.</td></tr>
+<tr data-s="blocked numbers storage com.android.providers.blockednumber"><td><a href="pkg/com.android.providers.blockednumber.html">Blocked numbers storage</a></td><td><code>com.android.providers.blockednumber</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="bluetooth com.android.bluetooth"><td><a href="pkg/com.android.bluetooth.html">Bluetooth</a></td><td><code>com.android.bluetooth</code></td><td><span class="badge b-never">Do not remove</span></td><td>Bluetooth; may cause crash loops.</td></tr>
+<tr data-s="calendar storage com.android.providers.calendar"><td><a href="pkg/com.android.providers.calendar.html">Calendar storage</a></td><td><code>com.android.providers.calendar</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="carrier configuration com.android.carrierconfig"><td><a href="pkg/com.android.carrierconfig.html">Carrier configuration</a></td><td><code>com.android.carrierconfig</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="carrier settings agent com.samsung.android.app.omcagent"><td><a href="pkg/com.samsung.android.app.omcagent.html">Carrier settings agent</a></td><td><code>com.samsung.android.app.omcagent</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="certificate installer com.android.certinstaller"><td><a href="pkg/com.android.certinstaller.html">Certificate installer</a></td><td><code>com.android.certinstaller</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="companion device pairing com.android.companiondevicemanager"><td><a href="pkg/com.android.companiondevicemanager.html">Companion device pairing</a></td><td><code>com.android.companiondevicemanager</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="config updater com.google.android.configupdater"><td><a href="pkg/com.google.android.configupdater.html">Config updater</a></td><td><code>com.google.android.configupdater</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="contacts app com.samsung.android.app.contacts"><td><a href="pkg/com.samsung.android.app.contacts.html">Contacts app</a></td><td><code>com.samsung.android.app.contacts</code></td><td><span class="badge b-never">Do not remove</span></td><td>Contacts and parts of the dialer.</td></tr>
+<tr data-s="contacts storage com.samsung.android.providers.contacts"><td><a href="pkg/com.samsung.android.providers.contacts.html">Contacts storage</a></td><td><code>com.samsung.android.providers.contacts</code></td><td><span class="badge b-never">Do not remove</span></td><td>Contacts, dialer and call log.</td></tr>
+<tr data-s="contacts storage com.android.providers.contacts"><td><a href="pkg/com.android.providers.contacts.html">Contacts storage</a></td><td><code>com.android.providers.contacts</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="device security monitoring com.samsung.android.dsms"><td><a href="pkg/com.samsung.android.dsms.html">Device security monitoring</a></td><td><code>com.samsung.android.dsms</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="download manager com.android.providers.downloads"><td><a href="pkg/com.android.providers.downloads.html">Download Manager</a></td><td><code>com.android.providers.downloads</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="downloads com.android.providers.downloads.ui"><td><a href="pkg/com.android.providers.downloads.ui.html">Downloads</a></td><td><code>com.android.providers.downloads.ui</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="dual-sim network switching com.android.ons"><td><a href="pkg/com.android.ons.html">Dual-SIM network switching</a></td><td><code>com.android.ons</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="emergency alerts service com.google.android.cellbroadcastservice"><td><a href="pkg/com.google.android.cellbroadcastservice.html">Emergency alerts service</a></td><td><code>com.google.android.cellbroadcastservice</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="external storage com.android.externalstorage"><td><a href="pkg/com.android.externalstorage.html">External storage</a></td><td><code>com.android.externalstorage</code></td><td><span class="badge b-never">Do not remove</span></td><td>File access.</td></tr>
+<tr data-s="face recognition com.samsung.android.bio.face.service"><td><a href="pkg/com.samsung.android.bio.face.service.html">Face recognition</a></td><td><code>com.samsung.android.bio.face.service</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="files picker com.android.documentsui"><td><a href="pkg/com.android.documentsui.html">Files picker</a></td><td><code>com.android.documentsui</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="fused location com.android.location.fused"><td><a href="pkg/com.android.location.fused.html">Fused location</a></td><td><code>com.android.location.fused</code></td><td><span class="badge b-never">Do not remove</span></td><td>Location in apps.</td></tr>
+<tr data-s="input devices com.android.inputdevices"><td><a href="pkg/com.android.inputdevices.html">Input devices</a></td><td><code>com.android.inputdevices</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="key chain com.android.keychain"><td><a href="pkg/com.android.keychain.html">Key chain</a></td><td><code>com.android.keychain</code></td><td><span class="badge b-never">Do not remove</span></td><td>Wi-Fi, VPN and secure connections.</td></tr>
+<tr data-s="knox push manager com.samsung.android.knox.pushmanager"><td><a href="pkg/com.samsung.android.knox.pushmanager.html">Knox push manager</a></td><td><code>com.samsung.android.knox.pushmanager</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="location provider com.android.location.provider"><td><a href="pkg/com.android.location.provider.html">Location provider</a></td><td><code>com.android.location.provider</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="media provider module com.google.android.providers.media.module"><td><a href="pkg/com.google.android.providers.media.module.html">Media provider module</a></td><td><code>com.google.android.providers.media.module</code></td><td><span class="badge b-never">Do not remove</span></td><td>Gallery, camera saving and file access.</td></tr>
+<tr data-s="media storage com.android.providers.media"><td><a href="pkg/com.android.providers.media.html">Media storage</a></td><td><code>com.android.providers.media</code></td><td><span class="badge b-never">Do not remove</span></td><td>Gallery, camera saving and file access.</td></tr>
+<tr data-s="module metadata com.google.android.modulemetadata"><td><a href="pkg/com.google.android.modulemetadata.html">Module metadata</a></td><td><code>com.google.android.modulemetadata</code></td><td><span class="badge b-never">Do not remove</span></td><td>System module updates.</td></tr>
+<tr data-s="my files com.sec.android.app.myfiles"><td><a href="pkg/com.sec.android.app.myfiles.html">My Files</a></td><td><code>com.sec.android.app.myfiles</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="network stack com.google.android.networkstack"><td><a href="pkg/com.google.android.networkstack.html">Network stack</a></td><td><code>com.google.android.networkstack</code></td><td><span class="badge b-never">Do not remove</span></td><td>Wi-Fi and mobile data.</td></tr>
+<tr data-s="network stack com.android.networkstack"><td><a href="pkg/com.android.networkstack.html">Network stack</a></td><td><code>com.android.networkstack</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="nfc service com.android.nfc"><td><a href="pkg/com.android.nfc.html">NFC service</a></td><td><code>com.android.nfc</code></td><td><span class="badge b-never">Do not remove</span></td><td>NFC and contactless payments.</td></tr>
+<tr data-s="one ui home com.sec.android.app.launcher"><td><a href="pkg/com.sec.android.app.launcher.html">One UI Home</a></td><td><code>com.sec.android.app.launcher</code></td><td><span class="badge b-never">Do not remove</span></td><td>Home screen and recent apps.</td></tr>
+<tr data-s="package installer com.google.android.packageinstaller"><td><a href="pkg/com.google.android.packageinstaller.html">Package installer</a></td><td><code>com.google.android.packageinstaller</code></td><td><span class="badge b-never">Do not remove</span></td><td>Installing apps and restoring packages.</td></tr>
+<tr data-s="permission controller com.google.android.permissioncontroller"><td><a href="pkg/com.google.android.permissioncontroller.html">Permission controller</a></td><td><code>com.google.android.permissioncontroller</code></td><td><span class="badge b-never">Do not remove</span></td><td>Permissions; may boot loop.</td></tr>
+<tr data-s="samsung authentication framework com.samsung.android.authfw"><td><a href="pkg/com.samsung.android.authfw.html">Samsung authentication framework</a></td><td><code>com.samsung.android.authfw</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="samsung camera com.sec.android.app.camera"><td><a href="pkg/com.sec.android.app.camera.html">Samsung Camera</a></td><td><code>com.sec.android.app.camera</code></td><td><span class="badge b-never">Do not remove</span></td><td>Camera.</td></tr>
+<tr data-s="samsung keyboard com.samsung.android.honeyboard"><td><a href="pkg/com.samsung.android.honeyboard.html">Samsung Keyboard</a></td><td><code>com.samsung.android.honeyboard</code></td><td><span class="badge b-never">Do not remove</span></td><td>Typing, including your PIN/password, if no other keyboard is installed and set.</td></tr>
+<tr data-s="samsung media provider com.samsung.android.providers.media"><td><a href="pkg/com.samsung.android.providers.media.html">Samsung media provider</a></td><td><code>com.samsung.android.providers.media</code></td><td><span class="badge b-never">Do not remove</span></td><td>Gallery and media access.</td></tr>
+<tr data-s="samsung policy manager com.samsung.android.scpm"><td><a href="pkg/com.samsung.android.scpm.html">Samsung policy manager</a></td><td><code>com.samsung.android.scpm</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="samsung setup wizard com.sec.android.app.secsetupwizard"><td><a href="pkg/com.sec.android.app.SecSetupWizard.html">Samsung setup wizard</a></td><td><code>com.sec.android.app.SecSetupWizard</code></td><td><span class="badge b-never">Do not remove</span></td><td>Setup after a reset; may block startup.</td></tr>
+<tr data-s="samsung wi-fi resources com.samsung.android.wifi.resources"><td><a href="pkg/com.samsung.android.wifi.resources.html">Samsung Wi-Fi resources</a></td><td><code>com.samsung.android.wifi.resources</code></td><td><span class="badge b-never">Do not remove</span></td><td>Wi-Fi.</td></tr>
+<tr data-s="secure element (nfc/sim) com.android.se"><td><a href="pkg/com.android.se.html">Secure element (NFC/SIM)</a></td><td><code>com.android.se</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="security log agent com.samsung.android.securitylogagent"><td><a href="pkg/com.samsung.android.securitylogagent.html">Security log agent</a></td><td><code>com.samsung.android.securitylogagent</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="settings com.android.settings"><td><a href="pkg/com.android.settings.html">Settings</a></td><td><code>com.android.settings</code></td><td><span class="badge b-never">Do not remove</span></td><td>Settings and many system screens.</td></tr>
+<tr data-s="settings storage com.android.providers.settings"><td><a href="pkg/com.android.providers.settings.html">Settings storage</a></td><td><code>com.android.providers.settings</code></td><td><span class="badge b-never">Do not remove</span></td><td>Boot loop.</td></tr>
+<tr data-s="share sheet com.android.intentresolver"><td><a href="pkg/com.android.intentresolver.html">Share sheet</a></td><td><code>com.android.intentresolver</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="shell com.android.shell"><td><a href="pkg/com.android.shell.html">Shell</a></td><td><code>com.android.shell</code></td><td><span class="badge b-never">Do not remove</span></td><td>adb itself, so nothing could be restored over USB.</td></tr>
+<tr data-s="sound picker com.samsung.android.secsoundpicker"><td><a href="pkg/com.samsung.android.secsoundpicker.html">Sound picker</a></td><td><code>com.samsung.android.secsoundpicker</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="system ui com.android.systemui"><td><a href="pkg/com.android.systemui.html">System UI</a></td><td><code>com.android.systemui</code></td><td><span class="badge b-never">Do not remove</span></td><td>Phone becomes unusable.</td></tr>
+<tr data-s="tethering com.google.android.networkstack.tethering"><td><a href="pkg/com.google.android.networkstack.tethering.html">Tethering</a></td><td><code>com.google.android.networkstack.tethering</code></td><td><span class="badge b-never">Do not remove</span></td><td>Hotspot/tethering; can break networking.</td></tr>
+<tr data-s="tethering com.android.networkstack.tethering"><td><a href="pkg/com.android.networkstack.tethering.html">Tethering</a></td><td><code>com.android.networkstack.tethering</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="theme center com.samsung.android.themecenter"><td><a href="pkg/com.samsung.android.themecenter.html">Theme center</a></td><td><code>com.samsung.android.themecenter</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="user dictionary com.android.providers.userdictionary"><td><a href="pkg/com.android.providers.userdictionary.html">User dictionary</a></td><td><code>com.android.providers.userdictionary</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="vpn dialogs com.android.vpndialogs"><td><a href="pkg/com.android.vpndialogs.html">VPN dialogs</a></td><td><code>com.android.vpndialogs</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="wallpaper and style com.samsung.android.app.dressroom"><td><a href="pkg/com.samsung.android.app.dressroom.html">Wallpaper and style</a></td><td><code>com.samsung.android.app.dressroom</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+<tr data-s="wi-fi resources com.android.wifi.resources"><td><a href="pkg/com.android.wifi.resources.html">Wi-Fi resources</a></td><td><code>com.android.wifi.resources</code></td><td><span class="badge b-never">Do not remove</span></td><td>Wi-Fi.</td></tr>
+<tr data-s="wi-fi sign-in pages com.google.android.captiveportallogin"><td><a href="pkg/com.google.android.captiveportallogin.html">Wi-Fi sign-in pages</a></td><td><code>com.google.android.captiveportallogin</code></td><td><span class="badge b-never">Do not remove</span></td><td>Blocked: removing it can break core phone functions.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="one-click" class="cta">
+<h2>Do it in one click</h2>
+<p>Typing adb commands one package at a time works, but it's slow and easy to get wrong.
+<strong>SafeSlim</strong> is a small Windows app that does the same per-user uninstall for you,
+using the list on this page. Every row shows its risk and what you lose, apps marked
+<em>Do not remove</em> are blocked, and anything it removes can be restored.</p>
+<div class="cards">
+<div class="card">
+<h3>SafeSlim Free</h3>
+<ul>
+<li>Scan the phone and tick apps one by one</li>
+<li><strong>Light</strong> quick pick (obvious third-party preloads)</li>
+<li>Risk rating and "what you lose" on every row</li>
+<li>Core packages are blocked</li>
+<li>Restore any removed app</li>
+<li>Works with Secure Folder / Dual Messenger (<code>--user 0</code>)</li>
+</ul>
+<p><a class="btn" href="https://github.com/ronkzinho/safeslim/releases/latest">Download SafeSlim Free</a></p>
+</div>
+<div class="card">
+<h3>SafeSlim Pro <span class="price">$5, one-time</span></h3>
+<ul>
+<li>Everything in Free</li>
+<li>Quick picks: <strong>Recommended</strong> and <strong>Maximum</strong></li>
+<li><strong>Undo everything</strong>: put back every app SafeSlim removed, in one go</li>
+</ul>
+<p><a class="btn btn-pro" href="https://ko-fi.com/s/51c492d602">Get SafeSlim Pro</a></p>
+</div>
+</div>
+<p class="small">Windows only. Made for Samsung Galaxy phones on One UI 5–7, tested on a Galaxy S20 FE (One UI 5.1).
+On first run it downloads Google's official platform-tools (adb) if they aren't already on your PC.
+Removed apps don't free storage space; the gain is fewer background services, notifications and ads.</p>
+</section>
+<script>
+(function () {
+  var q = document.getElementById('q'), out = document.getElementById('qcount');
+  var groups = document.querySelectorAll('.group');
+  function run() {
+    var t = q.value.trim().toLowerCase(), shown = 0;
+    groups.forEach(function (g) {
+      var n = 0;
+      g.querySelectorAll('tbody tr').forEach(function (r) {
+        var hit = !t || r.getAttribute('data-s').indexOf(t) !== -1;
+        r.hidden = !hit; if (hit) n++;
+      });
+      g.hidden = n === 0; shown += n;
+    });
+    out.textContent = t ? shown + ' match' + (shown === 1 ? '' : 'es') : '';
+  }
+  q.addEventListener('input', run);
+})();
+</script>
+</main>
+<footer class="foot"><div class="wrap">
+<p>Not affiliated with, endorsed by or sponsored by Samsung. Samsung, Galaxy and One UI are trademarks of Samsung Electronics.
+Removing apps this way is reversible, but you are changing your own phone, so do it at your own risk.</p>
+<p><a href="index.html">All apps</a> · <a href="how-to.html">How to set up adb</a> · <a href="https://github.com/ronkzinho/safeslim/releases/latest">SafeSlim Free</a> · <a href="https://ko-fi.com/s/51c492d602">SafeSlim Pro</a></p>
+</div></footer>
+</body>
+</html>
